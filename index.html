@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>スウェーデン出張 予習ノート 2027年1月</title>
+<meta name="claude:search" content="2027年1月のOLIVEスウェーデン出張に向けた予習ページ。11日間の行程、キャッシュレスや交通などの役立ち情報、スウェーデンの基本と850年の歴史、教育とイノベーションの仕組み、前回視察の学び、会う人と機関、現地で確かめる問い、用語とクイズをまとめている。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F8F7; --surface:#FFFFFF; --surface-2:#ECF1EF; --ink:#13233A; --ink-2:#46566B; --ink-3:#6F7D8E;
+  --line:#D5DDE1; --olive:#5C7026; --olive-deep:#3E4A1C; --olive-soft:#E7EDD6; --amber:#C96F1B; --amber-text:#96500F; --amber-soft:#FAEAD6;
+  --ice:#DCE8F0; --night:#0E1B30; --day:#F3C77A;
+  --f-display:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --f-body:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;
+  --f-num:"Barlow Condensed","Arial Narrow","Zen Kaku Gothic New",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0C1626; --surface:#132138; --surface-2:#1A2B46; --ink:#E8EDF4; --ink-2:#B4C0D0; --ink-3:#8B9AAE;
+    --line:#2A3B57; --olive:#B7CA79; --olive-deep:#D6E3A8; --olive-soft:#243118; --amber:#F0A24E; --amber-text:#F3B26B; --amber-soft:#3A2A16;
+    --ice:#1B2F4E; --night:#060D18; --day:#E9B762;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0C1626; --surface:#132138; --surface-2:#1A2B46; --ink:#E8EDF4; --ink-2:#B4C0D0; --ink-3:#8B9AAE;
+  --line:#2A3B57; --olive:#B7CA79; --olive-deep:#D6E3A8; --olive-soft:#243118; --amber:#F0A24E; --amber-text:#F3B26B; --amber-soft:#3A2A16;
+  --ice:#1B2F4E; --night:#060D18; --day:#E9B762;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.85;overflow-wrap:anywhere}
+a{color:var(--olive);text-underline-offset:3px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:2px;border-radius:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.num{font-family:var(--f-num);font-weight:600;letter-spacing:.01em}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;padding:1px 8px;border-radius:3px;line-height:1.7;white-space:nowrap}
+.tag.plan{background:var(--olive-soft);color:var(--olive-deep)}
+.tag.tbd{background:var(--amber-soft);color:var(--amber-text)}
+.tag.move{background:var(--surface-2);color:var(--ink-2)}
+.tag.olive{background:var(--olive);color:var(--paper)}
+.note{font-size:13px;color:var(--ink-3);line-height:1.7}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:14px;height:50px}
+.brand{font-family:var(--f-num);font-weight:600;letter-spacing:.1em;font-size:14px;white-space:nowrap;color:var(--ink);text-decoration:none}
+.brand span{color:var(--olive)}
+.chips{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
+.chips::-webkit-scrollbar{display:none}
+.chips a{padding:4px 11px;font-size:13px;color:var(--ink-2);text-decoration:none;white-space:nowrap;border-radius:999px}
+.chips a:hover{color:var(--ink);background:var(--surface-2)}
+.chips a[aria-current="true"]{background:var(--ink);color:var(--paper)}
+.theme{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:3px 12px;font-size:12px;cursor:pointer;white-space:nowrap}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#081120 0%,#0F2340 50%,#1B3B5A 100%);color:#EEF3F8}
+.aurora{position:absolute;inset:-25% -10% auto -10%;height:85%;pointer-events:none;filter:blur(56px);opacity:.5}
+.aurora i{position:absolute;border-radius:50%}
+.aurora i:nth-child(1){left:0;top:15%;width:52%;height:55%;background:radial-gradient(closest-side,#A7B96A,transparent);animation:d1 17s ease-in-out infinite alternate}
+.aurora i:nth-child(2){left:34%;top:0;width:46%;height:70%;background:radial-gradient(closest-side,#3FA796,transparent);animation:d2 23s ease-in-out infinite alternate}
+.aurora i:nth-child(3){left:66%;top:22%;width:34%;height:48%;background:radial-gradient(closest-side,#7C9A3A,transparent);animation:d1 29s ease-in-out infinite alternate-reverse}
+@keyframes d1{from{transform:translate(-4%,0) scale(1)}to{transform:translate(9%,7%) scale(1.18)}}
+@keyframes d2{from{transform:translate(6%,4%) scale(1.1)}to{transform:translate(-8%,-3%) scale(.92)}}
+.hero-in{position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(230px,.6fr);gap:clamp(20px,4vw,56px);align-items:center;padding-top:clamp(40px,7vw,84px);padding-bottom:clamp(64px,9vw,110px)}
+.kicker{font-family:var(--f-num);letter-spacing:.16em;font-size:14px;color:#C9D8A0;margin:0 0 18px}
+.hero h1{font-family:var(--f-display);font-weight:800;font-size:clamp(29px,4.7vw,56px);line-height:1.32;letter-spacing:.02em;margin:0 0 22px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:#F3C77A}
+.lede{max-width:34em;color:#CBD6E4;margin:0 0 30px;font-size:clamp(15px,1.5vw,17px)}
+.facts{display:flex;flex-wrap:wrap;gap:14px 36px;margin:0;padding:0;list-style:none}
+.facts li{display:flex;flex-direction:column}
+.facts b{font-family:var(--f-num);font-weight:600;font-size:clamp(38px,5vw,54px);line-height:1;color:#fff}
+.facts b small{font-size:.45em;font-family:var(--f-body);font-weight:500;margin-left:3px}
+.facts span{font-size:12.5px;color:#AFC0D4;margin-top:6px}
+.count{display:inline-block;margin-top:28px;font-size:13.5px;color:#0E1B30;background:#F3C77A;padding:3px 14px;border-radius:999px;font-weight:700}
+.mapbox{justify-self:center;width:min(100%,310px)}
+.map{width:100%;height:auto;display:block;overflow:visible}
+.map .land{fill:rgba(255,255,255,.07);stroke:rgba(255,255,255,.5);stroke-width:1;stroke-linejoin:round}
+.map .grid line{stroke:rgba(255,255,255,.16);stroke-width:.6}
+.map .grid .arc{stroke-dasharray:3 4;stroke:rgba(201,216,160,.6)}
+.map text{font-family:var(--f-body);font-size:11px;fill:#EEF3F8}
+.map .gl{font-family:var(--f-num);font-size:10px;fill:rgba(255,255,255,.5);letter-spacing:.06em}
+.map .sub{fill:#AFC0D4;font-size:9.5px}
+.map .now{fill:#F3C77A}
+.map .halo{fill:#F3C77A;opacity:.22;animation:pulse 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.map .prev{fill:none;stroke:#C9D8A0;stroke-width:1.3}
+.map .route-base{fill:none;stroke:rgba(243,199,122,.5);stroke-width:1;stroke-dasharray:2 4}
+.map .lead{stroke:rgba(201,216,160,.55);stroke-width:.7}
+.map .route{fill:none;stroke:#F3C77A;stroke-width:1.4;stroke-linecap:round;stroke-dasharray:520;stroke-dashoffset:0;animation:draw 3.4s .4s ease-out both}
+@keyframes draw{from{stroke-dashoffset:520}to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{transform:scale(.8);opacity:.3}50%{transform:scale(1.5);opacity:.08}}
+.mapcap{font-size:12px;color:#AFC0D4;line-height:1.6;margin:8px 0 0}
+.mapcap i{font-style:normal;display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.snow{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(28px,5vw,60px);display:block}
+.snow path{fill:var(--paper)}
+
+/* sections */
+.sec{padding-top:clamp(52px,8vw,92px);scroll-margin-top:40px}
+.sec-h{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 22px;align-items:end;border-bottom:2px solid var(--ink);padding-bottom:16px;margin-bottom:30px}
+.sec-no{font-family:var(--f-num);font-weight:600;font-size:clamp(54px,7vw,78px);line-height:.85;color:transparent;-webkit-text-stroke:1.5px var(--olive);grid-row:span 2}
+.sec-h h2{font-family:var(--f-display);font-weight:800;font-size:clamp(23px,3.2vw,35px);line-height:1.35;margin:0;text-wrap:balance}
+.sec-h p{margin:0;color:var(--ink-2);max-width:44em;font-size:15px}
+h3{font-family:var(--f-display);font-weight:700;font-size:20px;line-height:1.5;margin:0 0 8px}
+h4{font-size:15px;margin:0 0 4px;font-weight:700}
+.sub-h{display:flex;align-items:baseline;gap:12px;margin:44px 0 16px}
+.sub-h::after{content:"";flex:1;border-top:1px solid var(--line)}
+.sub-h h3{margin:0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:20px 22px}
+.card p{margin:0 0 8px}.card p:last-child{margin:0}
+.olive-note{border:1px solid var(--olive);border-radius:6px;padding:14px 18px;background:var(--olive-soft);color:var(--ink);font-size:14.5px;margin-top:18px}
+.olive-note .tag{margin-right:8px}
+
+/* trip */
+.who{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;align-items:center}
+.who span{font-size:13px;color:var(--ink-3);margin-right:4px}
+.pill{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:3px 14px;font-size:13px;cursor:pointer}
+.pill[aria-pressed="true"]{background:var(--olive);border-color:var(--olive);color:var(--paper)}
+.days{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 12px;scrollbar-width:thin}
+.day{flex:0 0 auto;min-width:66px;border:1px solid var(--line);background:var(--surface);padding:8px 10px 7px;border-radius:6px;cursor:pointer;text-align:left;line-height:1.3}
+.day b{display:block;font-family:var(--f-num);font-weight:600;font-size:25px;line-height:1}
+.day small{display:block;font-size:11px;color:var(--ink-3);margin-top:3px;white-space:nowrap}
+.day[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.day[aria-pressed="true"] small{color:color-mix(in srgb,var(--paper) 70%,transparent)}
+.day.key{border-bottom:3px solid var(--amber)}
+.trip{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(210px,.6fr);gap:26px;align-items:start;margin-top:8px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:22px clamp(16px,3vw,28px)}
+.panel-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:6px}
+.panel-h .num{font-size:44px;line-height:1}
+.panel-h span{color:var(--ink-2);font-size:14px}
+.track{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.track-h{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px;font-size:13px;color:var(--ink-2)}
+.track-h b{font-size:16px;color:var(--ink);font-family:var(--f-display)}
+.ev{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;padding:9px 0}
+.ev+.ev{border-top:1px dashed var(--line)}
+.ev time{font-family:var(--f-num);font-weight:600;font-size:17px;color:var(--olive);line-height:1.5}
+.ev h4{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+.ev p{margin:2px 0 0;font-size:14px;color:var(--ink-2);line-height:1.7}
+.golinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;align-items:center;font-size:13px;color:var(--ink-3)}
+.golinks a{font-size:13px;border:1px solid var(--olive);border-radius:999px;padding:1px 12px;text-decoration:none}
+.side{display:grid;gap:16px}
+.mini{background:var(--night);border-radius:6px;padding:14px;color:#EEF3F8}
+.mini svg{display:block;width:100%;max-width:170px;margin:0 auto;height:auto}
+.mini .land{fill:rgba(255,255,255,.08);stroke:rgba(255,255,255,.45);stroke-width:1.4}
+.mini .pt{fill:rgba(255,255,255,.45);transition:r .25s}
+.mini .pt.on{fill:#F3C77A}
+.mini .ring{fill:none;stroke:#F3C77A;stroke-width:2;opacity:0}
+.mini .ring.on{opacity:.9;animation:ring 1.8s ease-out infinite}
+@keyframes ring{from{r:6;opacity:.9}to{r:26;opacity:0}}
+.mini p{margin:10px 0 0;font-size:13px;text-align:center;color:#CBD6E4}
+.sun{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.sun h4{font-size:13px;color:var(--ink-2);font-weight:500}
+.sun strong{font-family:var(--f-num);font-weight:600;font-size:30px;line-height:1.2;display:block}
+.bar24{position:relative;height:16px;border-radius:3px;background:var(--night);margin:10px 0 4px;overflow:hidden}
+.bar24 i{position:absolute;top:0;bottom:0;background:linear-gradient(90deg,#E59A4C,var(--day) 30%,var(--day) 70%,#E59A4C);transition:left .4s,width .4s}
+.bar24 u{position:absolute;top:0;bottom:0;border:1px dashed rgba(255,255,255,.75);border-width:0 0 0 1px;opacity:.9}
+.ticks{display:flex;justify-content:space-between;font-family:var(--f-num);font-size:11px;color:var(--ink-3)}
+
+.tp{padding-top:4px}
+.legs{list-style:none;margin:6px 0 14px 14px;padding:0;counter-reset:leg;border-left:2px solid var(--olive)}
+.legs li{counter-increment:leg;position:relative;padding:0 0 20px 30px}
+.legs li:last-child{padding-bottom:2px}
+.legs li::before{content:counter(leg);position:absolute;left:-15px;top:0;width:28px;height:28px;border-radius:50%;background:var(--olive);color:var(--paper);font-family:var(--f-num);font-weight:600;font-size:16px;display:grid;place-items:center;line-height:1}
+.legs h4{font-size:16px;line-height:1.75}
+.legs h4 small{font-weight:500;color:var(--amber-text);margin-left:10px;font-size:13px;white-space:nowrap}
+.legs p{margin:2px 0 0;font-size:14.5px;color:var(--ink-2);max-width:46em}
+.apps{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.apps li{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:7px 14px;font-size:13.5px;color:var(--ink-2)}
+.apps li b{font-family:var(--f-num);font-weight:600;font-size:17px;color:var(--ink);margin-right:8px;letter-spacing:.02em}
+
+/* basics */
+.ledger{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.ledger div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 16px 14px;background:var(--surface)}
+.ledger b{display:block;font-family:var(--f-num);font-weight:600;font-size:38px;line-height:1.05;color:var(--olive)}
+.ledger b small{font-size:.45em;font-family:var(--f-body);margin-left:2px}
+.ledger span{display:block;font-size:13px;color:var(--ink-2);line-height:1.6;margin-top:6px}
+.tiers{display:grid;gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.tier{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;padding:14px 18px;align-items:center}
+.tier:nth-child(1){background:var(--surface)}
+.tier:nth-child(2){background:var(--ice)}
+.tier:nth-child(3){background:var(--olive-soft)}
+.tier b{font-family:var(--f-display);font-size:17px;line-height:1.4}
+.tier b small{display:block;font-family:var(--f-num);font-size:13px;color:var(--ink-2);letter-spacing:.04em}
+.tier p{margin:0;font-size:14px;line-height:1.7}
+.tax{display:grid;gap:14px}
+.taxrow{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.taxrow label{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.taxrow label b{font-family:var(--f-num);font-size:19px;font-weight:600}
+.meter{height:14px;background:var(--surface-2);border-radius:2px;display:flex;overflow:hidden}
+.meter i{display:block;height:100%}
+.meter .a{background:var(--olive)}.meter .b{background:#9FB25C}.meter .c{background:var(--amber)}.meter .d{background:var(--ink-3)}
+.legend{font-size:12.5px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:4px 14px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:0;font-size:14.5px}
+.kv dt{font-weight:700;white-space:nowrap}
+.kv dd{margin:0;color:var(--ink-2)}
+
+/* timeline */
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:96px;top:6px;bottom:6px;border-left:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:26px;padding:9px 0;position:relative}
+.tl li::before{content:"";position:absolute;left:92px;top:19px;width:9px;height:9px;border-radius:50%;background:var(--paper);border:2px solid var(--c,var(--ink-3))}
+.tl li.era{padding:26px 0 6px}
+.tl li.era::before{display:none}
+.tl li.era span{grid-column:1/-1;font-family:var(--f-display);font-weight:700;font-size:18px;background:var(--paper);position:relative;padding:2px 0}
+.tl .y{font-family:var(--f-num);font-weight:600;font-size:22px;line-height:1.35;text-align:right;color:var(--ink)}
+.tl h4{font-size:15.5px;line-height:1.6}
+.tl p{margin:1px 0 0;font-size:14px;color:var(--ink-2);line-height:1.7}
+.tl .k{font-size:11px;color:var(--c);font-weight:700;letter-spacing:.05em;margin-left:8px;white-space:nowrap}
+.c-gov{--c:#5B7FA6}.c-edu{--c:var(--olive)}.c-wel{--c:#A0668F}.c-inn{--c:var(--amber)}.c-oka{--c:#C2452D}
+:root[data-theme="dark"] .c-oka{--c:#F08A72}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .c-oka{--c:#F08A72}}
+.tl li.oka h4{color:var(--c)}
+
+/* strata */
+.strata{display:grid;gap:0;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.stratum{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:20px 22px;align-items:start}
+.stratum:nth-child(1){background:var(--surface)}
+.stratum:nth-child(2){background:var(--olive-soft)}
+.stratum:nth-child(3){background:color-mix(in srgb,var(--olive) 30%,var(--surface))}
+.stratum .d{font-family:var(--f-num);font-weight:600;font-size:15px;letter-spacing:.05em;color:var(--ink-2);line-height:1.4}
+.stratum .d b{display:block;font-size:34px;color:var(--ink);line-height:1}
+.stratum p{margin:4px 0 0;font-size:14.5px}
+.steps3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;border-top:2px solid var(--ink)}
+.steps3 div{padding:14px 18px 6px 0;border-right:1px solid var(--line);margin-right:18px}
+.steps3 div:last-child{border-right:0}
+.steps3 b{font-family:var(--f-num);font-size:22px;font-weight:600;color:var(--olive)}
+.steps3 p{margin:2px 0 8px;font-size:14px;color:var(--ink-2)}
+
+/* lanes */
+.lanes{border:1px solid var(--line);border-radius:6px;background:var(--surface);padding:16px clamp(12px,2.5vw,22px) 12px}
+.axis{display:grid;grid-template-columns:minmax(92px,150px) minmax(0,1fr);gap:12px;font-family:var(--f-num);font-size:12px;color:var(--ink-3)}
+.axis div{display:flex;justify-content:space-between}
+.lane{display:grid;grid-template-columns:minmax(92px,150px) minmax(0,1fr);gap:12px;align-items:center;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:9px 0;cursor:pointer;text-align:left}
+.lane .nm{font-weight:700;font-size:14px;line-height:1.4}
+.lane .nm small{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3);font-style:italic}
+.lane .trk{position:relative;height:20px;background:repeating-linear-gradient(90deg,transparent 0 calc(12.5% - 1px),var(--line) calc(12.5% - 1px) 12.5%)}
+.lane .trk i{position:absolute;top:3px;bottom:3px;border-radius:2px;background:var(--olive);opacity:.45;transition:opacity .2s}
+.lane:hover .trk i{opacity:.7}
+.lane[aria-pressed="true"] .trk i{opacity:1;background:var(--amber)}
+.lane[aria-pressed="true"] .nm{color:var(--amber-text)}
+.lane-d{margin-top:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.lane-d p{margin:0;font-size:14.5px}
+.ufnums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.ufnums div{padding:14px 14px 12px 0}
+.ufnums b{display:block;font-family:var(--f-num);font-weight:600;font-size:46px;line-height:1;color:var(--amber)}
+.ufnums b small{font-size:.4em;font-family:var(--f-body);margin-left:2px}
+.ufnums span{font-size:13px;color:var(--ink-2);line-height:1.6;display:block;margin-top:6px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:14px 0 0;counter-reset:f}
+.flow li{counter-increment:f;flex:1 1 150px;font-size:14px;border-top:3px solid var(--olive);padding-top:8px;line-height:1.6}
+.flow li::before{content:counter(f);font-family:var(--f-num);font-weight:600;font-size:20px;color:var(--olive);margin-right:8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12.5px;color:var(--ink-2);font-weight:700;border-bottom:2px solid var(--ink)}
+td.n{font-family:var(--f-num);font-size:17px;font-weight:600;white-space:nowrap}
+.tscroll{overflow-x:auto}
+
+/* towns */
+.tabs{display:flex;gap:0;border-bottom:2px solid var(--ink);overflow-x:auto;scrollbar-width:none}
+.tabs button{border:0;background:none;padding:10px 18px 9px;cursor:pointer;font-family:var(--f-display);font-weight:700;font-size:17px;white-space:nowrap;color:var(--ink-3);border-radius:6px 6px 0 0}
+.tabs button small{display:block;font-family:var(--f-num);font-size:11px;letter-spacing:.08em;font-weight:500}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--paper)}
+.town{padding-top:22px}
+.town-lead{font-family:var(--f-display);font-size:clamp(18px,2.2vw,23px);line-height:1.6;margin:0 0 18px;max-width:36em}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:0 28px}
+.item{border-top:1px solid var(--line);padding:13px 0}
+.item p{margin:0;font-size:14.5px;color:var(--ink-2)}
+.item p b{color:var(--ink)}
+.cmp{display:grid;gap:12px;margin-top:8px}
+.cmp .row{display:grid;grid-template-columns:96px minmax(0,1fr) 62px;gap:10px;align-items:center;font-size:14px}
+.cmp .row b{font-family:var(--f-num);font-size:19px;font-weight:600;text-align:right}
+
+/* lessons */
+.principles{list-style:none;margin:0;padding:0;counter-reset:p;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 30px}
+.principles li{counter-increment:p;display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;border-top:1px solid var(--line);padding:16px 0}
+.principles li::before{content:counter(p);font-family:var(--f-num);font-weight:600;font-size:40px;line-height:1;color:var(--olive)}
+.principles b{display:block;font-family:var(--f-display);font-size:17.5px;line-height:1.55}
+.principles span{font-size:14px;color:var(--ink-2);display:block;margin-top:3px}
+.quote{background:var(--night);color:#EEF3F8;border-radius:6px;padding:clamp(22px,4vw,40px);margin-top:30px;position:relative}
+.quote blockquote{margin:0;font-family:var(--f-display);font-weight:700;font-size:clamp(20px,3vw,31px);line-height:1.6;min-height:3.2em;text-wrap:balance}
+.quote cite{display:block;font-style:normal;font-size:13.5px;color:#AFC0D4;margin-top:14px}
+.quote .ctl{display:flex;gap:8px;align-items:center;margin-top:18px}
+.quote button{border:1px solid rgba(255,255,255,.4);background:none;color:#EEF3F8;border-radius:999px;padding:3px 16px;cursor:pointer;font-size:13px}
+.quote button:hover{background:rgba(255,255,255,.12)}
+.quote .ctl span{font-family:var(--f-num);font-size:14px;color:#AFC0D4;margin-left:6px}
+
+/* people */
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.search{flex:1 1 220px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:8px 12px;font:inherit;font-size:14.5px;min-width:0}
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:0 28px}
+.person{border-top:1px solid var(--line);padding:12px 0}
+.person h4{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;font-size:15.5px}
+.person .org{font-size:13px;color:var(--olive);font-weight:500;margin:1px 0 2px}
+.person p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.7}
+.empty{color:var(--ink-3);font-size:14px;padding:16px 0}
+
+/* questions */
+.qgroup{border-top:2px solid var(--ink);padding:14px 0 6px}
+.qgroup h3{font-size:17px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.qgroup h3 .num{color:var(--olive);font-size:20px}
+.q{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px dashed var(--line);font-size:14.5px;cursor:pointer;align-items:start}
+.q input{width:18px;height:18px;margin:5px 0 0;accent-color:var(--olive)}
+.q input:checked+span{color:var(--ink-3);text-decoration:line-through}
+
+/* glossary */
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 28px;margin:0}
+.gl div{border-top:1px solid var(--line);padding:11px 0}
+.gl dt{font-weight:700;font-size:15px}
+.gl dt i{font-style:italic;font-weight:400;color:var(--olive);margin-left:8px;font-size:13.5px}
+.gl dd{margin:2px 0 0;font-size:13.5px;color:var(--ink-2);line-height:1.7}
+.phr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}
+.phr div{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 14px}
+.phr b{display:block;font-family:var(--f-display);font-size:19px}
+.phr span{font-size:13px;color:var(--ink-2)}
+
+/* quiz */
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:clamp(18px,3.5vw,34px);max-width:760px}
+.quiz .prog{font-family:var(--f-num);font-size:14px;color:var(--ink-3);letter-spacing:.06em}
+.quiz h3{margin:6px 0 16px;font-size:clamp(18px,2.4vw,23px)}
+.opts{display:grid;gap:8px}
+.opt{border:1px solid var(--line);background:var(--paper);border-radius:6px;padding:10px 14px;text-align:left;cursor:pointer;font-size:15px}
+.opt:hover:not(:disabled){border-color:var(--olive)}
+.opt.ok{background:var(--olive-soft);border-color:var(--olive);font-weight:700}
+.opt.ng{background:var(--amber-soft);border-color:var(--amber)}
+.opt:disabled{cursor:default}
+.fb{margin:14px 0 0;font-size:14.5px;min-height:1.85em}
+.qnext{margin-top:14px;border:0;background:var(--ink);color:var(--paper);border-radius:999px;padding:6px 22px;cursor:pointer;font-size:14px}
+.score{font-family:var(--f-num);font-weight:600;font-size:62px;line-height:1;color:var(--olive)}
+
+footer{margin-top:clamp(60px,9vw,110px);border-top:1px solid var(--line);padding:30px 0 60px;font-size:13px;color:var(--ink-2)}
+footer h3{font-size:15px;font-family:var(--f-body)}
+footer ul{margin:6px 0 16px;padding-left:1.2em}
+footer li{margin:2px 0}
+
+@media (max-width:820px){
+  .hero-in{grid-template-columns:minmax(0,1fr)}
+  .mapbox{width:min(74%,270px)}
+  .trip{grid-template-columns:minmax(0,1fr)}
+  .side{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+  .sec-h{grid-template-columns:minmax(0,1fr)}
+  .sec-no{grid-row:auto}
+  .tl::before{left:70px}.tl li{grid-template-columns:58px minmax(0,1fr);gap:26px}.tl li::before{left:66px}.tl .y{font-size:16px}
+  .mini svg{max-width:118px}
+  .axis,.lane{grid-template-columns:104px minmax(0,1fr)}
+  .axis div span:nth-child(even){visibility:hidden}
+  .tabs button{padding:8px 10px 7px;font-size:15px}
+  .tscroll thead{display:none}
+  .tscroll tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+  .tscroll td{display:block;border:0;padding:2px 0}
+  .tscroll td.n{margin-top:4px;color:var(--olive)}
+  .tscroll td.n br{display:none}
+  .tscroll td.n .note{margin-left:8px}
+  .stratum,.tier{grid-template-columns:minmax(0,1fr);gap:6px}
+  .ev{grid-template-columns:64px minmax(0,1fr)}
+  .steps3 div{border-right:0;margin-right:0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="se-main" d="M15.0 420.0 L18.8 444.0 L30.0 472.0 L39.4 500.0 L46.9 516.0 L43.2 532.0 L48.8 550.0 L50.7 560.0 L57.3 566.4 L67.6 563.2 L76.1 558.0 L75.1 542.0 L84.5 534.0 L99.5 534.0 L108.0 528.0 L114.6 514.0 L116.4 492.0 L120.2 470.0 L118.3 452.0 L123.9 436.0 L131.5 430.0 L142.7 426.0 L154.0 416.0 L162.4 396.0 L159.6 376.0 L146.5 364.0 L131.5 354.0 L128.6 340.0 L127.7 320.0 L133.3 300.0 L133.3 284.0 L144.6 274.0 L152.1 260.0 L161.5 250.0 L174.6 240.0 L189.7 232.0 L199.1 216.0 L206.6 200.0 L204.7 188.0 L210.3 168.0 L223.5 158.0 L240.4 150.0 L260.1 146.8 L250.7 124.0 L255.4 108.0 L246.0 88.0 L249.8 64.0 L229.1 42.0 L212.2 32.0 L192.5 17.6 L184.0 40.0 L146.5 40.0 L142.7 62.0 L114.6 80.0 L108.9 100.0 L95.8 128.0 L80.7 136.0 L78.9 168.0 L62.0 196.0 L71.4 212.0 L45.1 220.0 L33.8 240.0 L35.7 272.0 L37.6 308.0 L47.9 328.0 L35.7 340.0 L43.2 364.0 L41.3 376.0 L28.2 388.0 L26.3 408.0 Z"/>
+<path id="se-gotland" d="M147.4 503.2 L157.7 490.0 L162.4 470.0 L169.0 460.8 L158.7 464.0 L146.5 480.0 L146.5 496.0 Z"/>
+<path id="se-oland" d="M114.6 532.0 L119.2 512.0 L127.7 486.0 L123.9 488.0 L115.5 516.0 Z"/>
+</defs></svg>
+
+<nav class="nav" aria-label="ページ内の移動">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">SWEDEN <span>2027</span></a>
+    <div class="chips" id="chips">
+      <a href="#trip">行程</a><a href="#tips">役立ち情報</a><a href="#basics">基本</a><a href="#history">歴史</a><a href="#why">近さの理由</a><a href="#education">教育</a><a href="#innovation">イノベーション</a><a href="#lessons">前回の学び</a><a href="#people">人と機関</a><a href="#questions">問い</a><a href="#words">ことば</a><a href="#quiz">クイズ</a>
+    </div>
+    <button class="theme" id="theme" type="button" aria-label="明るい表示と暗い表示を切り替える">明／暗</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap hero-in">
+    <div>
+      <p class="kicker">OLIVE ｜ スウェーデン出張 予習ノート ｜ 2027.01.21 – 01.31</p>
+      <h1>北の国で確かめる、<br>学びと<em>暮らし</em>の設計図。</h1>
+      <p class="lede">大学のない町が学びを引き込み、高校生の3人に1人が会社をつくり、破綻した工場の町が次の物語を書いている。前回11月の視察で見えたことを土台に、歴史から最新事情まで、出発前に読んでおきたいことを一枚にまとめました。</p>
+      <ul class="facts">
+        <li><b>11<small>日間</small></b><span>1月21日夜発、31日帰着</span></li>
+        <li><b>3<small>都市</small></b><span>ストックホルム、ウメオ、シェレフテオ</span></li>
+        <li><b>1.26</b><span>岡山大学とウメオ大学のMoU調印</span></li>
+      </ul>
+      <span class="count" id="count">出発は2027年1月21日</span>
+    </div>
+    <div class="mapbox">
+      <svg class="map" viewBox="-14 0 304 596" role="img" aria-label="スウェーデンの地図。今回の訪問地はストックホルム、ウメオ、シェレフテオ。前回はルンドも訪れた。">
+        <g class="grid">
+          <line x1="-14" x2="290" y1="580" y2="580"/><line x1="-14" x2="290" y1="380" y2="380"/><line x1="-14" x2="290" y1="180" y2="180"/>
+          <line class="arc" x1="-14" x2="290" y1="117.6" y2="117.6"/>
+        </g>
+        <text class="gl" x="-12" y="576">55°N</text><text class="gl" x="-12" y="376">60°N</text><text class="gl" x="-12" y="176">65°N</text><text class="gl" x="-12" y="113.5">北極圏 66.6°N</text>
+        <use href="#se-main" class="land"/><use href="#se-gotland" class="land"/><use href="#se-oland" class="land"/>
+        <path class="route-base" d="M145.9 406.8 C186 352 198 282 187 226.8 L200 190 C152 236 132 326 143.1 394"/>
+        <path class="route" d="M145.9 406.8 C186 352 198 282 187 226.8 L200 190 C152 236 132 326 143.1 394"/>
+        <circle class="prev" cx="54.3" cy="552" r="3.4"/><line class="lead" x1="58" y1="553" x2="88" y2="556"/><text x="91" y="560">ルンド</text><text class="sub" x="91" y="572">前回 11月</text>
+        <circle class="prev" cx="99.9" cy="443.6" r="3.4"/><line class="lead" x1="103.5" y1="443.8" x2="176" y2="446"/><text class="sub" x="179" y="449">リンショーピン</text><text class="sub" x="179" y="460">UF発祥の地</text>
+        <circle class="prev" cx="157.2" cy="196" r="3.4"/><text class="sub" x="150" y="194" text-anchor="end">内陸の町</text><text class="sub" x="150" y="205" text-anchor="end">分散型の看護教育</text>
+        <circle class="halo" cx="145.9" cy="406.8" r="10"/><circle class="now" cx="145.9" cy="406.8" r="4.2"/><text x="156" y="405">ストックホルム</text><text class="sub" x="156" y="417">1/22–27 調印式</text>
+        <circle class="halo" cx="187" cy="226.8" r="10"/><circle class="now" cx="187" cy="226.8" r="4.2"/><text x="197" y="233">ウメオ</text><text class="sub" x="197" y="245">1/27–29</text>
+        <circle class="halo" cx="200" cy="190" r="10"/><circle class="now" cx="200" cy="190" r="4.2"/><text x="210" y="186">シェレフテオ</text><text class="sub" x="210" y="198">1/29</text>
+      </svg>
+      <p class="mapcap"><i style="background:#F3C77A"></i>今回の訪問地　<i style="border:1.5px solid #C9D8A0"></i>前回の訪問地・関連地<br>岡山（北緯34.7度）は、この地図の下端からさらに約2,300km南です。</p>
+    </div>
+  </div>
+  <svg class="snow" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 L0 34 C180 6 330 52 520 30 C700 10 860 50 1010 28 C1090 17 1150 24 1200 34 L1200 60 Z"/></svg>
+</header>
+
+<main class="wrap">
+
+<!-- 01 trip -->
+<section class="sec" id="trip">
+  <div class="sec-h"><div class="sec-no">01</div><h2>11日間の行程</h2><p>日付を選ぶと、その日の動きと場所、日の出と日の入りが変わります。調整中の予定はそのまま「調整中」と表示しています。</p></div>
+  <div class="who" id="who" role="group" aria-label="メンバーで絞り込む"><span>メンバー</span></div>
+  <div class="days" id="days" role="group" aria-label="日付を選ぶ"></div>
+  <div class="trip">
+    <div class="panel" id="panel" aria-live="polite"></div>
+    <aside class="side">
+      <div class="mini">
+        <svg viewBox="-10 0 290 590" role="img" aria-label="選んだ日の場所"><use href="#se-main" class="land"/><use href="#se-gotland" class="land"/><use href="#se-oland" class="land"/>
+          <circle class="ring" id="ring" cx="145.9" cy="406.8" r="6"/>
+          <circle class="pt" data-loc="stockholm" cx="145.9" cy="406.8" r="7"/><circle class="pt" data-loc="sodertalje" cx="134" cy="418" r="5"/><circle class="pt" data-loc="umea" cx="187" cy="226.8" r="7"/><circle class="pt" data-loc="skelleftea" cx="200" cy="190" r="7"/>
+        </svg>
+        <p id="minicap"></p>
+      </div>
+      <div class="sun">
+        <h4 id="sun-name">日の出と日の入り</h4>
+        <strong id="sun-time"></strong>
+        <div class="bar24" aria-hidden="true"><i id="sun-bar"></i></div>
+        <div class="ticks" aria-hidden="true"><span>0</span><span>6</span><span>12</span><span>18</span><span>24時</span></div>
+        <p class="note" id="sun-note" style="margin:8px 0 0"></p>
+      </div>
+    </aside>
+  </div>
+  <p class="note" style="margin-top:14px">岡山側メンバーは狩野先生、舩倉、河野、桑田、竹原。26日から大石が加わります。ユースボードから学生1名程度の同行を募集中です。日の出と日の入りは緯度経度からの計算値、気温は平年の目安で、いずれも概数です。出発直前に予報を確認してください。</p>
+</section>
+
+<!-- 02 tips -->
+<section class="sec" id="tips">
+  <div class="sec-h"><div class="sec-no">02</div><h2>現地で役立つ情報</h2><p>財布を出す場面はほとんどありません。タッチ決済のカード1枚とアプリ数本で、空港から北の町まで動けます。場面を選んでください。料金は2026年の公表値で、改定されることがあります。</p></div>
+  <div class="filters" id="tip-tabs" role="group" aria-label="役立ち情報の場面を選ぶ">
+    <button type="button" class="pill" aria-pressed="true" data-tip="pay">支払いとキャッシュレス</button>
+    <button type="button" class="pill" aria-pressed="false" data-tip="air">空港から市内へ</button>
+    <button type="button" class="pill" aria-pressed="false" data-tip="sl">ストックホルムの電車とバス</button>
+    <button type="button" class="pill" aria-pressed="false" data-tip="north">ウメオとシェレフテオの移動</button>
+    <button type="button" class="pill" aria-pressed="false" data-tip="winter">冬の装備と習慣</button>
+    <button type="button" class="pill" aria-pressed="false" data-tip="help">入国と困ったとき</button>
+  </div>
+
+  <div class="tp" id="tip-pay">
+    <p class="town-lead">現金はほぼ使いません。VisaかMastercardのタッチ決済が、店でも交通でもそのまま通ります。</p>
+    <div class="items">
+      <div class="item"><h4>カード1枚でほぼ全部</h4><p>店、レストラン、ホテル、交通機関のほとんどがカード払いです。「Kontantfritt」（現金お断り）と掲げる店や施設も珍しくありません。</p></div>
+      <div class="item"><h4>暗証番号を確かめておく</h4><p>ICチップつきのカードが前提で、金額によって4桁の暗証番号を求められます。磁気だけのカードは使えないことが多いです。</p></div>
+      <div class="item"><h4>予備のカードを1枚</h4><p>American Expressなどは使えない店があります。VisaかMastercardを、予備を含めて2枚持つと安心です。</p></div>
+      <div class="item"><h4>Swishは旅行者には使えない</h4><p>スウェーデンの銀行口座と個人番号が必要なためです。「Swishで」と言われたら「Can I pay by card?」と聞けば足ります。</p></div>
+      <div class="item"><h4>クローナ建てを選ぶ</h4><p>端末に「円で払うか、クローナで払うか」が出たら、クローナ（SEK）を選びます。円建ては換算の手数料が上乗せされがちです。</p></div>
+      <div class="item"><h4>チップは基本いらない</h4><p>期待はされていません。レストランで良いサービスを受けたら、端数を切り上げるか1割ほどを足します。280クローナなら300クローナ、という感覚です。</p></div>
+      <div class="item"><h4>領収書は kvitto</h4><p>精算に使う領収書は「クヴィット」。レジで「Kan jag få kvitto?（カン ヤ フォー クヴィット）」と言えば出してくれます。アプリで買った乗車券は購入履歴の画面を保存しておきます。</p></div>
+      <div class="item"><h4>現金が要るとき</h4><p>「Bankomat」と書かれたATMでクローナを引き出せます。ユーロや円は店では使えません。</p></div>
+    </div>
+  </div>
+
+  <div class="tp" id="tip-air" hidden>
+    <p class="town-lead">アーランダ空港からストックホルム中心部までは約40km。速さ、安さ、人数で選びます。</p>
+    <div class="tscroll"><table>
+      <thead><tr><th>手段</th><th>特徴</th><th>料金と時間（大人片道）</th></tr></thead>
+      <tbody>
+        <tr><td><b>Arlanda Express</b><br><span class="note">空港特急</span></td><td>中央駅まで直行。10〜15分おきに出る。2人で460クローナ、3人で580クローナのまとめ買いがある。</td><td class="n">340クローナ<br><span class="note">約18〜20分</span></td></tr>
+        <tr><td><b>Flygbussarna</b><br><span class="note">空港バス</span></td><td>中央駅となりのCityterminalen行き。20〜30分おき。車内はカード払いのみ。</td><td class="n">129クローナ<br><span class="note">約45〜50分</span></td></tr>
+        <tr><td><b>Pendeltåg</b><br><span class="note">通勤電車</span></td><td>30分おき。ふつうの乗車券43クローナに、空港駅の通過料157クローナが加わる。改札でカードをかざして乗る。</td><td class="n">約200クローナ<br><span class="note">約40分</span></td></tr>
+        <tr><td><b>タクシー</b><br><span class="note">定額制の会社を選ぶ</span></td><td>料金は会社ごとに自由に決められる。乗る前に「Fast pris?（定額ですか）」と確かめ、車体の黄色い料金表示を見る。</td><td class="n">650〜800クローナ前後<br><span class="note">約40分、1〜4人</span></td></tr>
+      </tbody>
+    </table></div>
+    <div class="olive-note"><span class="tag olive">今回の使い分け</span>荷物の多い到着日に3〜4人で動くなら、定額タクシーが1人あたり200クローナ弱でホテルの玄関まで行けます。1人や2人ならArlanda Expressが速くて確実です。</div>
+  </div>
+
+  <div class="tp" id="tip-sl" hidden>
+    <p class="town-lead">地下鉄、バス、路面電車、通勤電車は、すべて交通局SLの共通の乗車券です。切符を買わず、カードをかざすだけで乗れます。</p>
+    <ol class="flow">
+      <li>改札かバスの読み取り機に、タッチ決済のカードかスマホをかざす</li>
+      <li>75分間は乗り換え自由。乗り換えのたびに同じカードをかざす</li>
+      <li>降りるときは何もしない。そのまま出る</li>
+    </ol>
+    <div class="items" style="margin-top:18px">
+      <div class="item"><h4>料金</h4><p>1回<b>43クローナ</b>で75分有効。24時間券180、72時間券360、7日券470クローナ。1日に5回以上乗る日は24時間券が得です。期間券はSLアプリか駅の券売機で買います。</p></div>
+      <div class="item"><h4>カードは1人1枚</h4><p>1枚のカードで払えるのは1人分です。全員が自分のカードかスマホを用意します。検札では、乗るときに使った同じカードを見せます。</p></div>
+      <div class="item"><h4>バスの乗り方</h4><p>現金では乗れません。前のドアから乗ってカードをかざし、降りたい停留所の手前で「STOP」ボタンを押して中ほどのドアから降ります。</p></div>
+      <div class="item"><h4>地下鉄の乗り方</h4><p>路線は緑、赤、青の3色。ホームの表示は終点の駅名なので、行きたい方向の終点を先に調べます。エスカレーターは右側に立ちます。</p></div>
+      <div class="item"><h4>今回の行き先</h4><p>Grand Hôtelは青線のKungsträdgården駅が最寄り。1月25日の交流会場（Gamla Brogatan 19）はT-Centralen駅から歩いて数分です。</p></div>
+      <div class="item"><h4>セーデルテリエへ</h4><p>Tom Tits Experimentのあるセーデルテリエは、通勤電車で約45分。ふつうのSLの乗車券で行けます。</p></div>
+    </div>
+  </div>
+
+  <div class="tp" id="tip-north" hidden>
+    <p class="town-lead">北の移動は、空路、空港バス、長距離バスの組み合わせ。どれも現金は使えず、カードかアプリです。</p>
+    <ol class="legs">
+      <li><h4>ストックホルムからウメオへ<small>空路 約1時間</small></h4><p>アーランダ空港の国内線。早朝便なので前夜のうちに空港までの足を決めておきます。パスポートは手元に。</p></li>
+      <li><h4>ウメオ空港から市内へ<small>空港バス80番</small></h4><p>中心部のVasaplanまで。市バスと同じ運賃で、アプリの事前購入なら31クローナ、車内でカード払いなら41クローナです。</p></li>
+      <li><h4>ウメオ市内<small>市バス Ultra</small></h4><p>1回券は1時間以内なら乗り換え自由。「Ultra」アプリで買うと車内より安くなります。</p></li>
+      <li><h4>ウメオからシェレフテオへ<small>長距離バス 約2時間</small></h4><p>県の交通局Länstrafikenの路線バス。「Tabussen.nu」アプリで時刻の検索と購入ができ、車内でもカードで買えます。同じ便の片道券を2枚以上まとめて事前に買うと20%引きです。</p></li>
+      <li><h4>シェレフテオから空港へ<small>空港バス 約23分</small></h4><p>中心部の広場Torget（Kanalgatan）から、出発便の1時間15分前に出ます。大人100クローナ。そこからアーランダ空港までは空路で約1時間10分です。</p></li>
+    </ol>
+    <p class="note">北部のバスは電波の弱い区間があり、オンライン専用のデビットカードは車内で通らないことがあります。事前にアプリで買うのが確実です。</p>
+  </div>
+
+  <div class="tp" id="tip-winter" hidden>
+    <p class="town-lead">外は氷点下10度、室内は20度以上。脱ぎ着しやすい重ね着が基本です。</p>
+    <div class="items">
+      <div class="item"><h4>服装</h4><p>防風の上着、薄手のダウンやフリース、帽子、手袋、マフラー。室内は暖かいので、厚い下着を重ねすぎないほうが楽です。</p></div>
+      <div class="item"><h4>靴</h4><p>凍った路面が多いので、底が滑りにくい靴を。靴につける滑り止め（broddar）は現地のスーパーやスポーツ店で買えます。</p></div>
+      <div class="item"><h4>暗さへの備え</h4><p>日の入りは15時台。夕方の移動は真っ暗です。上着やかばんに反射材（reflex）をつける人が多くいます。</p></div>
+      <div class="item"><h4>時間と呼び方</h4><p>会議は定刻に始まります。5分前には着いておきます。肩書きではなく、ファーストネームで呼び合います。</p></div>
+      <div class="item"><h4>fika と靴</h4><p>コーヒー休憩のfikaは、断らずに付き合うのが関係づくりの近道です。家庭や一部の施設では、入口で靴を脱ぎます。</p></div>
+      <div class="item"><h4>週番号</h4><p>日程を「v.4」のように週の番号で言う人が多くいます。2027年の第4週は、ちょうど1月25日から31日です。</p></div>
+      <div class="item"><h4>水と酒</h4><p>水道水はそのまま飲めます。お酒は国営の専売店Systembolagetでしか買えず、土曜は午後早くに閉まり、日曜は休みです。</p></div>
+      <div class="item"><h4>ことば</h4><p>英語はほぼどこでも通じます。最初の「Hej」と最後の「Tack」だけスウェーデン語にすると喜ばれます。</p></div>
+    </div>
+  </div>
+
+  <div class="tp" id="tip-help" hidden>
+    <p class="town-lead">番号は二つだけ覚えます。緊急は112、日本国大使館はストックホルムにあります。</p>
+    <div class="items">
+      <div class="item"><h4>入国審査</h4><p>EU共通の出入国システム（EES）で、最初に入国する空港で顔写真と指紋を登録します。乗り継ぎの時間に余裕を見てください。電子渡航認証ETIASは2027年4〜6月の開始予定で、今回は不要です（2026年12月時点）。</p></div>
+      <div class="item"><h4>緊急は 112</h4><p>警察、救急、消防の共通番号です。英語で通じます。</p></div>
+      <div class="item"><h4>体調が悪いとき</h4><p>薬局は「Apotek」の看板が目印です。急ぎでない医療の相談は電話1177。保険会社の連絡先も控えておきます。</p></div>
+      <div class="item"><h4>在スウェーデン日本国大使館</h4><p>Gärdesgatan 10, 115 27 Stockholm。電話 +46-8-579-35300。パスポートをなくしたら、警察に届けたうえで大使館へ。顔写真ページのコピーを別に持っておきます。</p></div>
+      <div class="item"><h4>カードが通らないとき</h4><p>別の端末や別のカードで試します。カード会社の海外用の連絡先を、スマホ以外にも控えておきます。</p></div>
+      <div class="item"><h4>通信と電池</h4><p>eSIMかローミングを出発前に設定します。寒いと電池の減りが早いので、スマホとモバイルバッテリーは上着の内ポケットへ。</p></div>
+    </div>
+  </div>
+
+  <div class="sub-h"><h3>入れておくアプリ</h3></div>
+  <ul class="apps">
+    <li><b>SL</b>ストックホルムの経路検索と乗車券</li>
+    <li><b>Arlanda Express</b>空港特急の切符</li>
+    <li><b>Ultra</b>ウメオの市バスと空港バス</li>
+    <li><b>Tabussen.nu</b>ウメオからシェレフテオへの長距離バス</li>
+    <li><b>SAS</b>国内線の搭乗券</li>
+    <li><b>Google マップ</b>電車とバスの乗り換え案内</li>
+  </ul>
+
+  <div class="sub-h"><h3>出発前のチェック</h3></div>
+  <div class="cols" id="prep" style="gap:0 34px">
+    <div class="qgroup">
+      <label class="q"><input type="checkbox"><span>パスポートと、顔写真ページのコピー</span></label>
+      <label class="q"><input type="checkbox"><span>VisaかMastercardを2枚。暗証番号を確認</span></label>
+      <label class="q"><input type="checkbox"><span>海外旅行保険と、保険会社の連絡先</span></label>
+      <label class="q"><input type="checkbox"><span>eSIMまたはローミングの設定</span></label>
+      <label class="q"><input type="checkbox"><span>アプリのインストール（SL、Ultra、Tabussen.nu）</span></label>
+    </div>
+    <div class="qgroup">
+      <label class="q"><input type="checkbox"><span>変換プラグ（C型）とモバイルバッテリー</span></label>
+      <label class="q"><input type="checkbox"><span>帽子、手袋、滑りにくい靴</span></label>
+      <label class="q"><input type="checkbox"><span>英語の名刺</span></label>
+      <label class="q"><input type="checkbox"><span>常備薬</span></label>
+      <label class="q"><input type="checkbox"><span>日程表と緊急連絡先の紙の控え</span></label>
+    </div>
+  </div>
+</section>
+
+<!-- 03 basics -->
+<section class="sec" id="basics">
+  <div class="sec-h"><div class="sec-no">03</div><h2>スウェーデン早わかり</h2><p>人口は日本の12分の1、面積は1.2倍。暮らしに近い仕事のほとんどを、290の基礎自治体と21の広域自治体が担っています。</p></div>
+  <div class="ledger">
+    <div><b>1,060<small>万人</small></b><span>人口。日本の約12分の1</span></div>
+    <div><b>45<small>万km²</small></b><span>面積。日本の約1.2倍</span></div>
+    <div><b>21 / 290</b><span>レギオン（広域）とコミューン（基礎）の数</span></div>
+    <div><b data-count="41.4" data-dec="1">41.4<small>%</small></b><span>税収の対GDP比。OECDで8位</span></div>
+    <div><b data-count="81.2" data-dec="1">81.2<small>%</small></b><span>就業率（20〜65歳）。女性は79.8%</span></div>
+    <div><b data-count="38.2" data-dec="1">38.2<small>%</small></b><span>成人の学習参加率。EUで1位（平均13.7%）</span></div>
+  </div>
+
+  <div class="sub-h"><h3>行政は三層、暮らしは下の二層が担う</h3></div>
+  <div class="cols" style="align-items:start">
+    <div class="tiers">
+      <div class="tier"><b>国<small>STATEN</small></b><p>外交、防衛、警察、年金、大学。高所得者だけが払う国の所得税と、25%の付加価値税が財源。</p></div>
+      <div class="tier"><b>レギオン<small>REGION ×21</small></b><p>医療、公共交通、地域開発。今回の相手 Region Västerbotten はここ。県民が払う所得税の約11%が直接入る。</p></div>
+      <div class="tier"><b>コミューン<small>KOMMUN ×290</small></b><p>学校、保育、介護、成人教育、都市計画。所得税の約21%が直接入る。ウメオ市もシェレフテオ市もここ。</p></div>
+    </div>
+    <div class="card">
+      <h3>税の入り先</h3>
+      <div class="tax">
+        <div class="taxrow"><label><span>地方所得税（全国平均）</span><b>32.38%</b></label><div class="meter"><i class="a" style="width:42%"></i><i class="b" style="width:22%"></i></div></div>
+        <div class="taxrow"><label><span>国の所得税（高所得部分のみ）</span><b>20%</b></label><div class="meter"><i class="d" style="width:40%"></i></div></div>
+        <div class="taxrow"><label><span>付加価値税（標準税率）</span><b>25%</b></label><div class="meter"><i class="d" style="width:50%"></i></div></div>
+        <div class="taxrow"><label><span>雇用主の社会保険料負担</span><b>31.42%</b></label><div class="meter"><i class="c" style="width:62.8%"></i></div></div>
+      </div>
+      <p class="legend" style="margin-top:12px"><span><i style="background:var(--olive)"></i>コミューン 約21%</span><span><i style="background:#9FB25C"></i>レギオン 約11%</span></p>
+      <p class="note" style="margin-top:8px">ふつうの勤労者の所得税は、全額が自分の住む自治体に入ります。住民が増えて稼ぐほど自治体が豊かになる。これが「近さ」の土台です（05章）。</p>
+    </div>
+  </div>
+
+  <div class="sub-h"><h3>政治と実用のメモ</h3></div>
+  <div class="cols">
+    <div class="card">
+      <h4>政治の最新（2026年12月）</h4>
+      <p style="font-size:14.5px">9月13日の総選挙のあと政権づくりが長引き、11月30日に穏健党のクリステション氏が首相に承認されました。12月4日に穏健党、中央党、キリスト教民主党、自由党の少数連立内閣が発足しています。</p>
+      <dl class="kv" style="margin-top:10px">
+        <dt>教育相</dt><dd>Simona Mohamsson</dd>
+        <dt>高等教育・研究相</dt><dd>Lotta Edholm</dd>
+        <dt>産業相・副首相</dt><dd>Elisabeth Thand Ringqvist</dd>
+        <dt>エネルギー相</dt><dd>Carl-Oskar Bohlin</dd>
+      </dl>
+      <p class="note" style="margin-top:8px">少数政権のため、予算や教育政策は野党との交渉次第です。現地で話題に出たら聞き役に回るのが安全です。</p>
+    </div>
+    <div class="card">
+      <h4>実用メモ</h4>
+      <dl class="kv">
+        <dt>時差</dt><dd>日本が8時間進んでいる。現地の朝9時は日本の17時</dd>
+        <dt>昼の長さ</dt><dd>ストックホルム約7.5時間、ウメオとシェレフテオは約6.6時間。15時には暗くなる</dd>
+        <dt>気温</dt><dd>ストックホルム−3〜1℃、ウメオ−11〜−4℃、シェレフテオ−13〜−5℃が目安</dd>
+        <dt>お金</dt><dd>クローナ（SEK）。1クローナはおよそ15円前後。支払いと交通は<a href="#tips">02章の役立ち情報</a>へ</dd>
+        <dt>電源</dt><dd>230V、丸ピン2本のC型（F型）</dd>
+        <dt>習慣</dt><dd>会議の合間のコーヒー休憩「fika」は、雑談で関係をつくる大事な時間</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 04 history -->
+<section class="sec" id="history">
+  <div class="sec-h"><div class="sec-no">04</div><h2>850年の年表</h2><p>中世の教区の自治から、UF、Northvolt、そして今回の調印まで。テーマで絞り込めます。</p></div>
+  <div class="filters" id="tl-filters" role="group" aria-label="年表のテーマで絞り込む"></div>
+  <ol class="tl" id="tl"></ol>
+</section>
+
+<!-- 05 why -->
+<section class="sec" id="why">
+  <div class="sec-h"><div class="sec-no">05</div><h2>なぜ大学と自治体と企業が、こんなに近いのか</h2><p>前回の視察でいちばん驚いたのは三者の距離の近さでした。人柄や文化ではなく、三つの層が積み重なった構造の産物です。</p></div>
+  <div class="strata">
+    <div class="stratum"><div class="d"><b>現在</b>税の構造</div><div><h3>人が育って残れば、自治体の税収が増える</h3><p>所得税の約32%が全額地方に入り、国からの移転は歳入の約2割（日本は約4割）。自治体にとって人材育成と企業誘致は、そのまま自分の財布の話です。シェレフテオ市が研究の種資金を出し、博士課程の学生まで雇う理由がここにあります。</p></div></div>
+    <div class="stratum"><div class="d"><b>1862</b>自治の制度</div><div><h3>850年続く「自分たちで決める」習慣</h3><p>12世紀から教区（socken）が教会を中心に貧民救済や学校を自分たちで運営してきました。1862年の地方自治令でコミューンと課税権が制度になります。学校も介護も、国の出先ではなく自治体の本業です。</p></div></div>
+    <div class="stratum"><div class="d"><b>中世</b>土地と身分</div><div><h3>領主のいない北</h3><p>スウェーデンの農民は農奴になったことがなく、1435年から身分制議会に席を持っていました。北部ノールランドには貴族の領地がほとんどなく、上下の距離が小さいまま今日に至ります。</p></div></div>
+  </div>
+  <div class="cols" style="margin-top:22px">
+    <div class="card"><h4>もう一つの根、読み書き</h4><p style="font-size:14.5px">1686年の教会法で、牧師が家々を回って読み書きと教理を試問する制度（husförhör）が始まりました。「全員が学ぶ」ことが宗教的な義務だった歴史が、民衆大学や学習サークル、いまの成人教育へ続いています。</p></div>
+    <div class="card"><h4>信頼の水準</h4><p style="font-size:14.5px">医療を信頼する人70%、大学63%、国会40%、政党19%（SOM研究所 2025年）。大学は政治よりずっと信頼されており、ウメオ大学のHolmberg学長は「政治に方向づけられない問いと結果を保たなければ、誰からも信頼されない」と語っています。</p></div>
+  </div>
+  <div class="sub-h"><h3>高福祉は、100年で三度つくり直されている</h3></div>
+  <div class="steps3">
+    <div><b>1928–1975</b><h4>つくる</h4><p>「国民の家」構想、労使の協調、積極的な職業訓練。個人単位課税（1971年）と保育の整備で女性の就労が広がる。</p></div>
+    <div><b>1990–2000</b><h4>危機で設計し直す</h4><p>金融危機で財政赤字がGDPの10%超に。税制、年金、介護（自治体へ移管）、財政ルールを一気に組み替えた。</p></div>
+    <div><b>2020年代</b><h4>再びひずみ</h4><p>自治体の多くが赤字。2033年までに80歳以上が38%増え、介護職員は32%増が必要。職員の4分の1が退職期を迎える。</p></div>
+  </div>
+  <div class="olive-note"><span class="tag olive">OLIVEの宿題</span>仕組みだけを切り取って持ち帰っても動きません。岡山で設計すべきは「人材育成の成果が自治体に返る仕組み」です。</div>
+</section>
+
+<!-- 06 education -->
+<section class="sec" id="education">
+  <div class="sec-h"><div class="sec-no">06</div><h2>教育　一生のどこからでも学びに戻れる</h2><p>年齢の軸の上に学びの場を並べました。行を選ぶと、数字とOLIVEの視点が出ます。</p></div>
+  <div class="lanes">
+    <div class="axis"><span>年齢</span><div><span>6</span><span>14</span><span>22</span><span>30</span><span>38</span><span>46</span><span>54</span><span>62</span><span>70</span></div></div>
+    <div id="lanes"></div>
+    <div class="lane-d" id="lane-d" aria-live="polite"></div>
+  </div>
+
+  <div class="sub-h"><h3>UF　高校生が1年間、本物の会社を経営する</h3></div>
+  <div class="ufnums">
+    <div><b data-count="43738">43,738<small>人</small></b><span>2025/26年度の高校生。1980年以来最大の伸び</span></div>
+    <div><b data-count="13520">13,520<small>社</small></b><span>同年度に登録されたUF会社</span></div>
+    <div><b>1/3</b><span>同学年の高校生のうちUFを経験する割合</span></div>
+    <div><b data-count="68">68<small>万人</small></b><span>1980年からの累計経験者</span></div>
+  </div>
+  <ol class="flow">
+    <li>3〜5人で会社を登録（登録料300クローナ）</li>
+    <li>家族などから少額の出資を集める（上限15,000クローナ）</li>
+    <li>教員と企業アドバイザーの伴走で、本物の顧客に売る</li>
+    <li>県の見本市と全国大会で発表する</li>
+    <li>年度末に清算し、年次報告を出す</li>
+  </ol>
+  <div class="cols" style="margin-top:22px">
+    <div class="card"><h4>広がり方</h4><p style="font-size:14.5px">1980年にリンショーピンで2社35人から。1984年に全国組織、1990年代に24地域へ。2001年ごろ1学年1万人、いまは4万人台。高校の科目「起業」（100ポイント）として成績がつき、銀行は口座とSwishを無料で貸します。法人格はなく、保険と税務はUFが一括で面倒を見ます。</p></div>
+    <div class="card"><h4>効果の研究</h4><p style="font-size:14.5px">1994年の卒業生を16年追った研究では、UF経験者は所得が約12%高く、失業日数が約20%少なく、管理職になる確率が44%、起業する確率が約20%高い結果でした。もともと意欲の高い生徒が選ぶ影響は残る、という留保つきです。</p></div>
+    <div class="card"><h4>現場の姿</h4><p style="font-size:14.5px">ルンドのHedda Anderssongymnasietは「参加する、貢献する、リードする」の3年進級モデルで、UF参加514人は全国最大。ヴェステルボッテン県は1,265人・400社で、電気・エネルギー科や調理科など職業系で伸びています。</p></div>
+  </div>
+  <div class="olive-note"><span class="tag olive">OLIVEでは</span>高校にUF岡山型（講師バンクをアドバイザーに、E-PBL AWARDを県大会に）、大学にはチームで会社を続けるフィンランドやモンドラゴン型。1月28日のUF Västerbottenとの意見交換（調整中）で、最小構成を聞きます。</div>
+
+  <div class="sub-h"><h3>大学のない町に、学びを届ける</h3></div>
+  <div class="tscroll"><table>
+    <thead><tr><th>仕組み</th><th>中身</th><th>数字</th></tr></thead>
+    <tbody>
+      <tr><td><b>分散型の看護師養成</b><br><span class="note">ウメオ大学</span></td><td>内陸8自治体で開講。出願はその地域の住民登録者に限定し、実習も地元で行う。場所の制約を外すのではなく、あえて場所に結びつけて定着をねらう。</td><td class="n">2030年まで<br><span class="note">国の期限付き予算</span></td></tr>
+      <tr><td><b>医学部の地域化</b><br><span class="note">ウメオ大学、2011年〜</span></td><td>6学期以降の臨床教育を北部3都市に分散。卒業生の3分の2超が実習した地域で初期研修に入る。</td><td class="n">約2倍<br><span class="note">北部4県に残る医師</span></td></tr>
+      <tr><td><b>就労統合型の教員養成</b><br><span class="note">ウメオ大学、2021年〜</span></td><td>自治体が学生を50%雇用し、週3日は学校で働き週2日は大学で学ぶ。入学と雇用は別の手続き。</td><td class="n">107人<br><span class="note">約70校が受入</span></td></tr>
+      <tr><td><b>Akademi Norr</b><br><span class="note">内陸12自治体の連合、2000年〜</span></td><td>大学のない自治体が首長級の連合をつくり、高等教育を引き込む。各町の学習センター（lärcentrum）は試験会場と試験監督を提供する。</td><td class="n">年1億円未満<br><span class="note">で25年</span></td></tr>
+      <tr><td><b>Campus Skellefteå と SUA</b><br><span class="note">シェレフテオ市</span></td><td>市が用意したキャンパスに複数の大学が入居。市と地元企業の財団SUAは「大学ではない。教育をキュレートする」と自分を定義する。</td><td class="n">50%<br><span class="note">学生の地元出身率</span></td></tr>
+    </tbody>
+  </table></div>
+  <div class="cols" style="margin-top:22px">
+    <div class="card"><h4>ウメオ大学という実例</h4><p style="font-size:14.5px">1965年、北部に医師や教員が足りないという理由で開学。市の人口は4.7万人から13.5万人へ約3倍になりました。一方で内陸は40年で人口が4割減り、大学は2011年から分散配置に転じています。「大学があれば人は残るのか」への答えは「都市には残る、後背地は縮む」でした。</p></div>
+    <div class="card"><h4>働き手の学び直し</h4><p style="font-size:14.5px">自治体の成人教育Komvuxは約35.7万人が学び、介護職への最大の入口です。ストックホルムのKomvux Södermalmは約1,800人・67コースで、移民向けスウェーデン語と介護の職業教育を組み合わせた「3ステップで准看護師へ」というコースがあります。1月25日の訪問を打診中です。</p></div>
+  </div>
+</section>
+
+<!-- 07 innovation -->
+<section class="sec" id="innovation">
+  <div class="sec-h"><div class="sec-no">07</div><h2>イノベーション　町ごとに違う勝ち筋</h2><p>首都、南の大学町、北の大学町、北の工業の町。四つの町は別々のやり方で、知恵を仕事に変えています。</p></div>
+  <div class="tabs" role="tablist" id="tabs">
+    <button role="tab" aria-selected="true" aria-controls="t-stockholm" id="tb-stockholm" type="button">ストックホルム<small>STOCKHOLM</small></button>
+    <button role="tab" aria-selected="false" aria-controls="t-umea" id="tb-umea" type="button">ウメオ<small>UMEÅ</small></button>
+    <button role="tab" aria-selected="false" aria-controls="t-skelleftea" id="tb-skelleftea" type="button">シェレフテオ<small>SKELLEFTEÅ</small></button>
+    <button role="tab" aria-selected="false" aria-controls="t-lund" id="tb-lund" type="button">ルンド<small>LUND・前回</small></button>
+  </div>
+  <div class="town" id="t-stockholm" role="tabpanel" aria-labelledby="tb-stockholm">
+    <p class="town-lead">人口あたりの起業が日本の数倍ある国の、スタートアップの首都。今回は北部の人たちが首都に集まる週に訪れます。</p>
+    <div class="items">
+      <div class="item"><h4>世界に出た会社</h4><p>Spotify、Klarna、Skype、Mojang（Minecraft）、King、iZettle。最近ではAI開発のLovable。IKEAは1943年に17歳のカンプラードが創業し、創業家の財団はいまもUFを支えています。</p></div>
+      <div class="item"><h4>Swish</h4><p>2012年に大手銀行が共同で始めた送金アプリ。運営は銀行の共同出資会社Getswish。高校生のUF会社にも無料で使わせ、現金のいらない商売を10代に体験させています。</p></div>
+      <div class="item"><h4>SISP <span class="tag tbd">1/25 時刻確認中</span></h4><p>Swedish Incubators & Science Parks。全国のインキュベーターとサイエンスパークの業界団体で、ウメオのUminovaやシェレフテオのScience Cityも会員です。</p></div>
+      <div class="item"><h4>NSSO 新年交流会 <span class="tag plan">1/25 17:00</span></h4><p>North Sweden Stockholm Office。北部4レギオン、ウメオやシェレフテオなどの市、大学、Skellefteå Kraftが共同で置く首都の事務所。北部の関係者に一度に会える場です。</p></div>
+      <div class="item"><h4>Västerbottensdagarna <span class="tag plan">1/26</span></h4><p>ヴェステルボッテン県の自治体・企業・大学がグランドホテルに集まる冬の催し。地方が首都に出向いて自分を売り込む仕掛けそのものが見どころです。</p></div>
+      <div class="item"><h4>Tom Tits Experiment <span class="tag tbd">1/24 調整中</span></h4><p>ストックホルム近郊セーデルテリエの体験型科学館。子どもが手を動かして科学に触れる場を、町がどう支えているかを見ます。</p></div>
+    </div>
+    <div class="sub-h"><h3>起業の数を日本と比べる</h3></div>
+    <div class="cmp">
+      <div class="row"><span>スウェーデン</span><div class="meter"><i class="a" style="width:84%"></i></div><b>8.4%</b></div>
+      <div class="row"><span>日本</span><div class="meter"><i class="d" style="width:61%"></i></div><b>6.1%</b></div>
+    </div>
+    <p class="note" style="margin-top:8px">成人のうち起業の準備中か起業3年半以内の人の割合（GEM調査。スウェーデン2024年、日本2023年）。新設企業はスウェーデンが年7万社超、日本の新設法人は約15.4万社で、人口あたりではスウェーデンが数倍になりますが、統計の定義が違うので目安です。</p>
+  </div>
+  <div class="town" id="t-umea" role="tabpanel" aria-labelledby="tb-umea" hidden>
+    <p class="town-lead">60年前に国が置いた大学が、町を3倍にした。いまはその大学が、自分の引力を打ち消すように外へ出ていく。</p>
+    <div class="items">
+      <div class="item"><h4>ウメオ大学</h4><p>学生<b>42,695人</b>、職員約4,600人、収入約57億クローナ。研究費の52%が外部資金。学長Tora Holmbergは社会学者で、2025年4月就任。</p></div>
+      <div class="item"><h4>Innovation Office と教授特権</h4><p>年に約150件のアイデアが持ち込まれます。スウェーデンでは研究成果の権利が大学ではなく研究者個人に属し（lärarundantaget）、大学は伴走役に徹します。</p></div>
+      <div class="item"><h4>ノーベル賞の発見</h4><p>Emmanuelle Charpentierはウメオ大学の研究所MIMSでCRISPR-Cas9につながる発見をし、2020年にノーベル化学賞を受けました。</p></div>
+      <div class="item"><h4>Co-op 教育</h4><p>在学中に同じ企業で2回の有給就労と卒業研究を行う仕組み。工学系卒業生の3年後の就業定着は98.7%で全国1位。約40社が参加。</p></div>
+      <div class="item"><h4>CERUM</h4><p>地域科学の研究センター。地域のデータを独立した立場で分析する役割。OLIVEの「AI地域科学チーム」案の発想元です。</p></div>
+      <div class="item"><h4>InnoGS <span class="tag plan">1/27–28</span></h4><p>ゲームの手法で若者の参画と地方の人材定着を進めるEUの事業（Interreg NPA、2025年3月〜2028年2月、約160万ユーロ）。フィンランドのSavonia応用科学大学が代表で、北欧の周縁地域が組んでいます。</p></div>
+    </div>
+    <div class="olive-note"><span class="tag olive">OLIVEでは</span>MoUの4分野は、社会イノベーションと起業、地域開発と生涯学習、人材と健康・ウェルビーイング、食料安全保障。最初の具体案件を1月26日の円卓で探ります。</div>
+  </div>
+  <div class="town" id="t-skelleftea" role="tabpanel" aria-labelledby="tb-skelleftea" hidden>
+    <p class="town-lead">人口7.5万人の町が巨大電池工場を呼び、失い、それでも隠さずに次を書いている。前回もっとも学びの多かった町です。</p>
+    <div class="items">
+      <div class="item"><h4>Skellefteå Kraft</h4><p>1906年から市が持ち続ける電力会社。他の町が売った電力会社を手放さず、配当は年に約2,500万ユーロ。水力の安い電気が誘致の武器です。</p></div>
+      <div class="item"><h4>Northvolt の誘致と破綻</h4><p>市は土地、電力、住宅、学校など「工場以外のすべて」を用意しました。会社は2025年に破産。国は会社ではなく、失業した個人を守りました。</p></div>
+      <div class="item"><h4>Lyten が引き継ぐ <span class="tag move">最新</span></h4><p>米国のLytenが2026年2月に買収を完了し、限定的に再稼働。敷地にはデータセンターの計画もあります。2026年10月時点の雇用は数百人規模で、最盛期には届いていません。</p></div>
+      <div class="item"><h4>Sara kulturhus</h4><p>木造の高層文化施設とホテル。対立、勇気ある政治家の決断、建設、そして町の誇りへ、という4段階を経たと聞きました。</p></div>
+      <div class="item"><h4>Creative Crowd と Arctic Game Lab</h4><p>旧劇場を映像とゲームの制作拠点に。娯楽、伝統産業、防災訓練の三本足で、教材のゲーム化を一緒に作る話に前向きでした。</p></div>
+      <div class="item"><h4>ACE Powerhouse</h4><p>エネルギーの実証拠点 Arctic Center of Energy。匿名化した実データを開放する施設が2027年秋から年末に完成予定です。</p></div>
+      <div class="item"><h4>Allvargalan <span class="tag tbd">1/29 出番確認中</span></h4><p>シェレフテオで開かれる催し。OLIVEはパネル登壇の打診を受けており、若手職員が登壇する方向で時間帯を確認しています。</p></div>
+      <div class="item"><h4>大学がなかった町</h4><p>「成功していたから大学を望まなかった。大きな間違いだった」。若者が戻らない理由は大学の不在に加え、法務や企画などの本社機能が首都にあることでした。</p></div>
+    </div>
+  </div>
+  <div class="town" id="t-lund" role="tabpanel" aria-labelledby="tb-lund" hidden>
+    <p class="town-lead">今回は訪れませんが、前回の視察の前半はここでした。大学発の会社づくりが、数字で語られる町です。</p>
+    <div class="items">
+      <div class="item"><h4>LU Ventures の流れ</h4><p>年<b>300件</b>のアイデア登録から<b>50件</b>を検証し、会社にする。初回投資は約6万ドル、ポートフォリオ55社、25年で約150社。「大学では遅い、もっと早く」。</p></div>
+      <div class="item"><h4>Ideon と Medicon Village</h4><p>Ideonに約300社、製薬会社の撤退跡を財団にしたMedicon Villageに約130社。撤退を次の拠点に変えた例です。</p></div>
+      <div class="item"><h4>MAX IV と ESS</h4><p>放射光施設MAX IVは年2,000人の研究者が利用。13か国が出資する中性子施設ESSが続きます。Science Villageは「子どもからシンクロトロンまで」をつなぐ構想。</p></div>
+      <div class="item"><h4>ルンド市の動き方</h4><p>住民の半分が35歳未満。市の担当者は「10分で大企業を集められる」「書類なしで協働する」と言い、生徒と教員の岡山訪問を構想しています。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 lessons -->
+<section class="sec" id="lessons">
+  <div class="sec-h"><div class="sec-no">08</div><h2>前回の視察で見えた七つの原理</h2><p>2026年11月、ルンド、ストックホルム、シェレフテオ、ウメオで21件の面談をしました。骨子に取り込んだ結論です。</p></div>
+  <ol class="principles">
+    <li><div><b>暮らしの魅力を高めないと、エッセンシャルワーカー不足は解消しない</b><span>養成の定員を増やしても、住みたい町でなければ人は残らない。</span></div></li>
+    <li><div><b>学びの魅力は、親の暮らしの魅力</b><span>子どもの学びの場は、親が働き暮らす場の魅力と切り離せない。</span></div></li>
+    <li><div><b>三者の近さは、構造の産物</b><span>人材育成の成果が自治体に返る仕組みを、岡山でも設計する。</span></div></li>
+    <li><div><b>サテライトは、研究部門の拠点として置く</b><span>教室だけでは続かない。地元企業と組む研究が先にあり、教育が後から育つ。</span></div></li>
+    <li><div><b>大型投資の恩恵は外から来た人に渡りやすい</b><span>自治体の仕事は「工場以外のすべて」。住宅、学校、文化を整える。</span></div></li>
+    <li><div><b>町の魅力は、10年前の15〜19歳への投資で決まる</b><span>ユースセンターや文化施設の効果は、遅れてやって来る。</span></div></li>
+    <li><div><b>物語の持ち主をつくり、隠さない</b><span>失敗も含めて語り続ける人がいる町は、次の投資を呼べる。</span></div></li>
+  </ol>
+  <div class="quote" id="quote">
+    <blockquote id="q-text"></blockquote>
+    <cite id="q-cite"></cite>
+    <div class="ctl"><button type="button" id="q-prev">前へ</button><button type="button" id="q-next">次の言葉</button><span id="q-n"></span></div>
+  </div>
+  <p class="note" style="margin-top:8px">現地の言葉は録音の自動文字起こしからの要約で、逐語ではありません。</p>
+</section>
+
+<!-- 09 people -->
+<section class="sec" id="people">
+  <div class="sec-h"><div class="sec-no">09</div><h2>会う人と機関</h2><p>名前、所属、町で探せます。前回会った人の言葉を覚えておくと、再会のときに話が早く進みます。</p></div>
+  <div class="tools">
+    <input class="search" id="p-search" type="search" placeholder="名前や所属で探す（例：ウメオ、UF、Kraft）" aria-label="人と機関を検索">
+    <div id="p-filters" role="group" aria-label="絞り込み" style="display:flex;flex-wrap:wrap;gap:6px"></div>
+  </div>
+  <div class="plist" id="plist"></div>
+</section>
+
+<!-- 10 questions -->
+<section class="sec" id="questions">
+  <div class="sec-h"><div class="sec-no">10</div><h2>現地で確かめる問い</h2><p>聞けたものにチェックを入れてください。チェックはこのページを開いている間だけ残ります。<span id="q-count" class="num" style="color:var(--olive);margin-left:6px;white-space:nowrap;display:inline-block"></span></p></div>
+  <div id="qgroups" class="cols" style="gap:0 34px"></div>
+</section>
+
+<!-- 11 words -->
+<section class="sec" id="words">
+  <div class="sec-h"><div class="sec-no">11</div><h2>ことば</h2><p>資料や会話に出てくるスウェーデン語と、最初のひとことです。</p></div>
+  <div class="tools"><input class="search" id="g-search" type="search" placeholder="用語を探す（例：Komvux、レギオン）" aria-label="用語を検索"></div>
+  <dl class="gl" id="gl"></dl>
+  <div class="sub-h"><h3>最初のひとこと</h3></div>
+  <div class="phr">
+    <div><b>Hej!</b><span>ヘイ。こんにちは。誰にでも使える</span></div>
+    <div><b>Tack så mycket</b><span>タック ソ ミュッケ。ありがとうございます</span></div>
+    <div><b>God morgon</b><span>グ モロン。おはようございます</span></div>
+    <div><b>Trevligt att träffas</b><span>トレーヴリット アット トレッファス。お会いできてうれしいです</span></div>
+    <div><b>Ursäkta</b><span>ウーシェクタ。すみません</span></div>
+    <div><b>Skål!</b><span>スコール。乾杯</span></div>
+    <div><b>Hej då</b><span>ヘイ ド。さようなら</span></div>
+    <div><b>Vi kommer från Okayama</b><span>ヴィ コンメル フロン オカヤマ。岡山から来ました</span></div>
+  </div>
+</section>
+
+<!-- 12 quiz -->
+<section class="sec" id="quiz">
+  <div class="sec-h"><div class="sec-no">12</div><h2>予習クイズ</h2><p>10問です。間違えた問いは、該当する章へのリンクが出ます。</p></div>
+  <div class="quiz" id="quizbox" aria-live="polite"></div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <h3>このページについて</h3>
+    <ul>
+      <li>2026年12月27日時点の情報です。行程のうち「調整中」「確認中」としたものは未確定です。</li>
+      <li>交通機関の料金は2026年に各社や観光局が公表している金額です。年明けに改定されることがあるので、利用前にアプリや公式サイトで確かめてください。所要時間、エスカレーターの立ち位置、滑り止めや反射材、Systembolagetの営業時間、電話1177、駅から会場までの距離などは一般的な知識と旅行案内による目安です。</li>
+      <li>前回視察（2026年11月）の内容は、プロジェクト内の視察メモ、録音の要点索引、所感メモ、骨子v9.0の改訂メモにもとづいています。人名の綴りや一部の数字には現地確認中のものがあります。</li>
+      <li>自治体歳入に占める国からの移転の割合（スウェーデン約2割、日本約4割）は所感メモの概数で、出典を確認中です。</li>
+      <li>年表のうちウプサラ大学・ルンド大学の創立、国民学校令、Ideon、EU加盟、NATO加盟、Skype・Klarna・Spotifyの創業年、Northvoltの立地決定の年、Sara kulturhusの開館年、ヴェステルボッテン県の面積と人口、および人口・面積・気温・通貨換算・電源は一般的な知識による記載で、今回あらためて出典確認はしていません。</li>
+    </ul>
+    <h3>外部の出典</h3>
+    <ul>
+      <li><a href="https://www.swedenabroad.se/sv/utlandsmyndigheter/finland-helsingfors/aktuellt/nyheter/sveriges-nya-regering/" target="_blank" rel="noopener">Sweden Abroad「Sveriges nya regering」（2026年12月7日）</a></li>
+      <li><a href="https://hurbra.se/sveriges-nya-regering-2026/" target="_blank" rel="noopener">hurbra.se「Sveriges nya regering 2026」（首相承認の日付と連立の構成）</a></li>
+      <li><a href="https://www.interreg-npa.eu/projects/innogs/home/about-the-project/" target="_blank" rel="noopener">Interreg NPA「InnoGS – About the project」</a></li>
+      <li><a href="https://www.businesswire.com/news/home/20260226538293/en" target="_blank" rel="noopener">Business Wire「Lyten Completes Acquisition of Northvolt」（2026年2月26日）</a></li>
+      <li><a href="https://www.energy-storage.news/?p=96200" target="_blank" rel="noopener">Energy-Storage.news（2026年2月27日、Lytenの再稼働とデータセンター計画）</a></li>
+      <li>交通と支払い：<a href="https://www.visitstockholm.com/good-to-know/public-transportation/" target="_blank" rel="noopener">Visit Stockholm（SLの料金）</a>、<a href="https://www.routesnorth.com/sweden/stockholm/getting-arlanda-stockholm-city/" target="_blank" rel="noopener">Routes North（アーランダ空港から市内）</a>、<a href="https://www.stockholm-spirit.com/guides/arlanda-airport-to-city-options/" target="_blank" rel="noopener">Stockholm Spirit（同、2026年10月更新）</a>、<a href="https://www.tabussen.nu/en/lanstrafiken/tickets/how-to-buy-a-ticket/" target="_blank" rel="noopener">Tabussen.nu（ヴェステルボッテンのバス）</a>、<a href="https://www.tabussen.nu/en/ultra/tickets-and-prices/single-tickets/" target="_blank" rel="noopener">Ultra（ウメオ市バス）</a>、<a href="https://www.skebuss.se/en/flygbussen/" target="_blank" rel="noopener">Skellefteå buss（空港バス）</a>、<a href="https://visitsweden.com/about-sweden/currency-prices" target="_blank" rel="noopener">Visit Sweden（支払い）</a>、<a href="https://visitsweden.com/about-sweden/tipping/" target="_blank" rel="noopener">同（チップ）</a>、<a href="https://www.transportstyrelsen.se/en/road/commercial-transport/price-information-for-taxi-journeys-in-sweden/" target="_blank" rel="noopener">Transportstyrelsen（タクシー料金）</a></li>
+      <li>入国と緊急：<a href="https://www.connexionfrance.com/transport/etias-update-eu-travel-authorisation-scheme-set-to-launch-spring-2027/837708" target="_blank" rel="noopener">The Connexion（ETIASは2027年第2四半期、2026年12月24日）</a>、<a href="https://www.mofa.go.jp/mofaj/annai/zaigai/list/europe/sweden.html" target="_blank" rel="noopener">外務省（在スウェーデン日本国大使館）</a></li>
+      <li><a href="https://ungforetagsamhet.se/" target="_blank" rel="noopener">Ung Företagsamhet（UF）</a>　<a href="https://www.umu.se/en/" target="_blank" rel="noopener">Umeå University</a></li>
+    </ul>
+    <p>OLIVE スウェーデン出張 予習ノート｜岡山大学</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function el(tag,attrs,html){var e=document.createElement(tag);if(attrs)for(var k in attrs)e.setAttribute(k,attrs[k]);if(html!=null)e.innerHTML=html;return e}
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* theme */
+$('#theme').addEventListener('click',function(){
+  var r=document.documentElement,cur=r.getAttribute('data-theme');
+  if(!cur)cur=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
+  r.setAttribute('data-theme',cur==='dark'?'light':'dark');
+});
+
+/* countdown */
+(function(){
+  var dep=new Date(2027,0,21),end=new Date(2027,0,31),now=new Date();now.setHours(0,0,0,0);
+  var d=Math.round((dep-now)/864e5),c=$('#count');
+  if(d>0)c.textContent='出発まであと'+d+'日';
+  else if(now<=end)c.textContent='出張中　'+(1-d)+'日目';
+  else c.textContent='出張は終了しました';
+})();
+
+/* scrollspy */
+(function(){
+  var links=$$('#chips a'),map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  if(!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.removeAttribute('aria-current')});var a=map[e.target.id];if(a){a.setAttribute('aria-current','true');var box=$('#chips');box.scrollTo({left:a.offsetLeft-box.clientWidth/2+a.clientWidth/2,behavior:reduce?'auto':'smooth'})}}})},{rootMargin:'-30% 0px -60% 0px'});
+  $$('main section').forEach(function(s){io.observe(s)});
+})();
+
+/* counters */
+(function(){
+  if(reduce||!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;io.unobserve(e.target);
+    var b=e.target,to=parseFloat(b.dataset.count),dec=+(b.dataset.dec||0),t0=null,node=b.firstChild,fin=node.nodeValue;
+    setTimeout(function(){node.nodeValue=fin},1400);
+    function f(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/900),v=to*(1-Math.pow(1-p,3));node.nodeValue=dec?v.toFixed(dec):Math.round(v).toLocaleString('en-US');if(p<1)requestAnimationFrame(f)}
+    requestAnimationFrame(f);
+  })},{threshold:.6});
+  $$('[data-count]').forEach(function(b){io.observe(b)});
+})();
+
+/* trip */
+var WHO={kano:'狩野先生',funa:'舩倉',kk:'河野・桑田・竹原（＋学生）',oishi:'大石'};
+var ST={plan:'予定',tbd:'調整中',move:'移動'};
+var GO={tips:'02 役立ち情報',basics:'03 基本',history:'04 歴史',why:'05 近さの理由',education:'06 教育',innovation:'07 イノベーション',lessons:'08 前回の学び',people:'09 人と機関',questions:'10 問い'};
+var SUN={
+  stockholm:{n:'ストックホルム',r:494,s:946,rt:'8:14',st:'15:46',h:'7.5',tp:'−3〜1℃'},
+  sodertalje:{n:'セーデルテリエ',r:494,s:946,rt:'8:14',st:'15:46',h:'7.5',tp:'−3〜1℃'},
+  umea:{n:'ウメオ',r:513,s:910,rt:'8:33',st:'15:10',h:'6.6',tp:'−11〜−4℃'},
+  skelleftea:{n:'シェレフテオ',r:512,s:906,rt:'8:32',st:'15:06',h:'6.6',tp:'−13〜−5℃'},
+  london:{n:'ロンドン',r:475,s:987,rt:'7:55',st:'16:27',h:'8.5',tp:'2〜8℃'},
+  jp:{n:'岡山',r:427,s:1045,rt:'7:07',st:'17:25',h:'10.3',tp:'1〜9℃'}
+};
+var DAYS=[
+ {id:'18',b:'18–20',w:'月〜水',c:'ロンドン',tracks:[
+  {who:['kano'],loc:'london',place:'ロンドン',items:[
+   {t:'1/18',h:'日本を出発、ロンドン着',s:'move'},
+   {t:'1/19 9:00',h:'Bett Ministerial Symposium 1日目',d:'会場はInterContinental London、8:00開場。各国の教育行政の責任者が集まる会合。',s:'plan'},
+   {t:'1/20',h:'シンポジウム2日目、Bett UK',d:'教育テクノロジーの大きな見本市。',s:'plan'}]},
+  {who:['funa','kk'],loc:'jp',place:'岡山',items:[
+   {t:'1/18 17:00',h:'OLIVE キックオフセレモニー',d:'19:00まで。狩野先生はロンドンのため欠席。',s:'plan'}]}]},
+ {id:'21',b:'21',w:'木',c:'関空発',tracks:[
+  {who:['funa','kk'],loc:'jp',place:'岡山から関西空港へ',items:[{t:'夜',h:'関西空港を出発',d:'機中泊。ここから8時間の時差に体を合わせ始める。',s:'move'}]},
+  {who:['kano'],loc:'london',place:'ロンドン',items:[{t:'終日',h:'Bett UK',s:'plan'}]}]},
+ {id:'22',b:'22',w:'金',c:'ストックホルム',tracks:[
+  {who:['funa','kk'],loc:'stockholm',place:'ストックホルム',items:[{t:'日中',h:'ストックホルム着',d:'アーランダ空港から市内へ。日の入りは15時台。',s:'move'}]},
+  {who:['kano'],loc:'london',place:'ロンドン',items:[{t:'終日',h:'Bett UK 最終日',s:'plan'}]}],go:['tips']},
+ {id:'23',b:'23',w:'土',c:'ストックホルム',tracks:[
+  {who:['funa','kk'],loc:'stockholm',place:'ストックホルム',items:[{t:'終日',h:'待機日',d:'時差の調整と、翌週に向けた事前打合せ。街を歩いて、カード決済やSwishの表示を観察するのも予習になる。',s:'plan'}]},
+  {who:['kano'],loc:'stockholm',place:'ロンドンからストックホルムへ',items:[{t:'未定',h:'ストックホルムへ移動',d:'23日か24日で調整中。',s:'tbd'}]}],go:['tips','basics']},
+ {id:'24',b:'24',w:'日',c:'セーデルテリエ',tracks:[
+  {who:['kano','funa','kk'],loc:'sodertalje',place:'ストックホルム近郊',items:[{t:'日中',h:'Tom Tits Experiment 訪問',d:'セーデルテリエの体験型科学館。訪問を調整中。',s:'tbd'}]}],go:['innovation','education']},
+ {id:'25',b:'25',w:'月',c:'ストックホルム',key:1,tracks:[
+  {who:['kano','funa','kk'],loc:'stockholm',place:'ストックホルム',items:[
+   {t:'午前',h:'Komvux と Skolverket の訪問',d:'Vilho氏が打診中。成人教育の現場と、学校庁のイノベーション担当。',s:'tbd'},
+   {t:'未定',h:'SISP との会議',d:'インキュベーターとサイエンスパークの全国団体。時刻を確認中。',s:'tbd'},
+   {t:'13:30',h:'Horizon GRACE ワークショップ',d:'15:30まで。Grand Hôtelの「Uppsala」室。気候変動と北部の農山村がテーマ。申込は1月18日まで。',s:'plan'},
+   {t:'17:00',h:'NSSO 新年交流会',d:'20:00まで。Gamla Brogatan 19。北部の自治体・大学・企業の関係者が集まる。申込は1月18日まで。',s:'plan'}]}],go:['education','innovation','questions']},
+ {id:'26',b:'26',w:'火',c:'調印式',key:1,tracks:[
+  {who:['kano','funa','kk','oishi'],loc:'stockholm',place:'ストックホルム　Grand Hôtel',items:[
+   {t:'この日から',h:'大石が合流',d:'最終日まで同行する。',s:'plan'},
+   {t:'日中',h:'岡山大学とウメオ大学のMoU調印式',d:'分野を限った大学間協定。今回の出張の中心。',s:'plan'},
+   {t:'同日',h:'三者円卓会議',d:'岡山大学、ウメオ大学、Region Västerbotten。岡山側は「大学とOLIVE」、先方は「大学とレギオン」という対の構図で臨む。',s:'plan'},
+   {t:'夕方',h:'Västerbottensdagarna 開会式と夕食会',d:'県を挙げた首都での発信の場。',s:'plan'}]}],go:['why','people','questions']},
+ {id:'27',b:'27',w:'水',c:'ウメオ',tracks:[
+  {who:['kano','funa','kk','oishi'],loc:'umea',place:'ストックホルムからウメオへ',items:[
+   {t:'早朝',h:'空路でウメオへ',d:'約1時間。気温は一段下がる。',s:'move'},
+   {t:'日中',h:'InnoGS 会議 1日目',d:'テーマは若者の創造的な未来。グリーンランド、アイスランド、フィンランド、アイルランドなどの関係者が参加。',s:'plan'}]},
+  {who:['funa'],loc:'umea',place:'ウメオから帰国へ',items:[{t:'会議後',h:'帰国便に乗る',d:'舩倉のみ。機中泊。',s:'move'}]}],go:['tips','innovation','education']},
+ {id:'28',b:'28',w:'木',c:'ウメオ',tracks:[
+  {who:['kano','kk','oishi'],loc:'umea',place:'ウメオ',items:[
+   {t:'日中',h:'InnoGS 会議 2日目',s:'plan'},
+   {t:'未定',h:'UF Västerbotten との意見交換',d:'高校生の起業家教育の地域事務所。調整中。',s:'tbd'}]},
+  {who:['funa'],loc:'jp',place:'岡山',items:[{t:'日中',h:'岡山に帰着',s:'move'}]}],go:['education','questions']},
+ {id:'29',b:'29',w:'金',c:'シェレフテオ',key:1,tracks:[
+  {who:['kano','kk','oishi'],loc:'skelleftea',place:'ウメオからシェレフテオへ',items:[
+   {t:'午前',h:'バスでシェレフテオへ',d:'海沿いを北へ約130km。',s:'move'},
+   {t:'未定',h:'Allvargalan パネル登壇',d:'出番の時間帯をJenny氏に確認中。',s:'tbd'},
+   {t:'夜',h:'夜の便でアーランダ空港へ',d:'空港周辺に宿泊。',s:'move'}]}],go:['tips','innovation','lessons','questions']},
+ {id:'30',b:'30',w:'土',c:'帰国便',tracks:[
+  {who:['kano','kk','oishi'],loc:'stockholm',place:'アーランダ空港',items:[{t:'日中',h:'直行便で羽田へ',d:'機中泊。',s:'move'}]}]},
+ {id:'31',b:'31',w:'日',c:'岡山着',tracks:[
+  {who:['kano','kk','oishi'],loc:'jp',place:'羽田から岡山へ',items:[{t:'日中',h:'岡山に帰着',d:'記憶が新しいうちに、聞けた問いと持ち帰る宿題を整理する。',s:'move'}]}],go:['questions']}
+];
+var curDay='26',curWho='all';
+function renderWho(){
+  var box=$('#who');
+  [['all','全員']].concat(Object.keys(WHO).map(function(k){return [k,WHO[k]]})).forEach(function(p){
+    var b=el('button',{type:'button','class':'pill','aria-pressed':p[0]===curWho?'true':'false'},p[1]);
+    b.addEventListener('click',function(){curWho=p[0];$$('.pill',box).forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');renderDay()});
+    box.appendChild(b);
+  });
+}
+function renderDays(){
+  var box=$('#days');
+  DAYS.forEach(function(d){
+    var b=el('button',{type:'button','class':'day'+(d.key?' key':''),'aria-pressed':d.id===curDay?'true':'false','data-id':d.id},'<b>'+d.b+'</b><small>'+d.w+'　'+d.c+'</small>');
+    b.addEventListener('click',function(){curDay=d.id;$$('.day',box).forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');renderDay()});
+    box.appendChild(b);
+  });
+}
+function renderDay(){
+  var d=DAYS.filter(function(x){return x.id===curDay})[0];
+  var tracks=d.tracks.filter(function(t){return curWho==='all'||t.who.indexOf(curWho)>=0});
+  var h='<div class="panel-h"><span class="num">1/'+d.b+'</span><span>'+d.w+'曜日</span></div>';
+  if(!tracks.length)h+='<p class="empty">この日、'+WHO[curWho]+'の予定はありません（'+(curWho==='funa'?'舩倉は28日に岡山へ戻ります':curWho==='oishi'?'大石は26日から合流します':'合流前です')+'）。</p>';
+  tracks.forEach(function(t){
+    h+='<div class="track"><div class="track-h"><b>'+t.place+'</b><span>'+t.who.map(function(w){return WHO[w]}).join('、')+'</span></div>';
+    t.items.forEach(function(i){h+='<div class="ev"><time>'+i.t+'</time><div><h4>'+i.h+' <span class="tag '+i.s+'">'+ST[i.s]+'</span></h4>'+(i.d?'<p>'+i.d+'</p>':'')+'</div></div>'});
+    h+='</div>';
+  });
+  if(d.go)h+='<div class="golinks"><span>この日の予習</span>'+d.go.map(function(g){return '<a href="#'+g+'">'+GO[g]+'</a>'}).join('')+'</div>';
+  $('#panel').innerHTML=h;
+  var loc=tracks.length?tracks[0].loc:'jp',pt=null;
+  $$('.mini .pt').forEach(function(p){var on=p.dataset.loc===loc;p.classList.toggle('on',on);if(on)pt=p});
+  var ring=$('#ring');
+  if(pt){ring.setAttribute('cx',pt.getAttribute('cx'));ring.setAttribute('cy',pt.getAttribute('cy'));ring.classList.add('on')}else ring.classList.remove('on');
+  var s=SUN[loc];
+  $('#minicap').textContent=pt?s.n:(loc==='london'?'この日はロンドン（地図の南西、約1,400km先）':'この日は日本または機内');
+  $('#sun-name').textContent=s.n+'の日の出と日の入り';
+  $('#sun-time').textContent=s.rt+' – '+s.st;
+  $('#sun-bar').style.left=(s.r/14.4)+'%';$('#sun-bar').style.width=((s.s-s.r)/14.4)+'%';
+  $('#sun-note').textContent='昼は約'+s.h+'時間'+(loc==='jp'?'':'（岡山は約10.3時間）')+'。気温の目安は'+s.tp+'。';
+}
+renderWho();renderDays();renderDay();
+(function(){var box=$('#days'),b=$('.day[aria-pressed="true"]',box);if(b)box.scrollLeft=Math.max(0,b.offsetLeft-box.offsetLeft-box.clientWidth/2+b.clientWidth/2)})();
+
+/* tips */
+(function(){
+  var btns=$$('#tip-tabs .pill');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on?'true':'false');$('#tip-'+x.dataset.tip).hidden=!on});
+  })});
+})();
+
+/* timeline */
+var CATS={gov:'自治と税',edu:'学び',wel:'福祉と労働',inn:'産業とイノベーション',oka:'岡山との接点'};
+var TL=[
+ ['era','中世から近世　自治の土台'],
+ ['12世紀','教区（socken）が自治の単位になる','教会を中心に、村が貧民救済や共有地のことを自分たちで決める習慣が始まる。','gov'],
+ ['1435','農民が身分制議会に席を持つ','貴族、聖職者、市民に並ぶ第四の身分として。スウェーデンの農民は農奴制を経験していない。','gov'],
+ ['1477','ウプサラ大学が創立','北欧で最も古い大学。1666年には南のルンド大学が続く。','edu'],
+ ['1686','教会法と読み書きの試問','牧師が家々を回り、読み書きと教理を確かめる。識字が農村まで広がる。','edu'],
+ ['era','19世紀　制度になる'],
+ ['1842','国民学校令','すべての教区に学校を置くことが義務になる。','edu'],
+ ['1862','地方自治令','コミューンと県の議会が発足し、課税権を持つ。いまの地方所得税の原型。','gov'],
+ ['1868','最初の民衆大学','成績も学歴も問わない成人の学校。対話と寄宿生活で学ぶ。','edu'],
+ ['era','20世紀　福祉国家と学び直し'],
+ ['1902','学習サークルが始まる','仲間と本を読み議論する学び方。1912年に労働者教育協会ABFができる。','edu'],
+ ['1906','Skellefteå Kraft 創業','シェレフテオ市が自前の電力会社を持つ。120年後も市の所有のまま。','inn'],
+ ['1928','「国民の家」構想','国を、誰も取り残さない家にたとえた演説。福祉国家の出発点。','wel'],
+ ['1938','サルトシェーバーデン協約','労使が国の介入なしに交渉で決める約束。協調の土台になる。','wel'],
+ ['1943','IKEA 創業','17歳のイングヴァル・カンプラードが南部の農村で始める。','inn'],
+ ['1951','レーン＝メイドナー・モデル','同じ仕事には同じ賃金。競争力のない企業は退出し、国が職業訓練で人を移す。','wel'],
+ ['1965','ウメオ大学が開学','北部に医師や教員が足りないという理由で、国が第5の大学を置く。学生は約2,000人。','edu'],
+ ['1971','個人単位の課税','夫婦合算をやめる。女性の就労を押し上げた決定打。','wel'],
+ ['1974','学習休暇法と親保険','働く人が学ぶために休む権利と、両親が分け合える育児休業。','wel'],
+ ['1980','UF がリンショーピンで始まる','大学生2人の卒業研究から。最初は2社35人。','edu'],
+ ['1983','Ideon サイエンスパーク','ルンドに北欧初期のサイエンスパークができる。','inn'],
+ ['era','1990年代から　危機と作り直し'],
+ ['1990–93','金融危機と大改革','税制改革、介護の自治体移管、学校選択制。財政赤字はGDPの10%を超えた。','wel'],
+ ['1990s','シェレフテオにキャンパスの芽','ルレオ工科大学の木材科学から始まり、産業との連携、ゲームやサイバーセキュリティへ広がる。','edu'],
+ ['1995','EU に加盟','地域開発の資金（Interregなど）が北部にも入るようになる。','gov'],
+ ['1997','成人教育の大拡張','Kunskapslyftet。初年度だけで11万席。失業者の学び直しを国が支える。','edu'],
+ ['2000','Akademi Norr 設立','大学のない内陸の自治体が連合を組み、高等教育を引き込み始める。','edu'],
+ ['2003–06','Skype、Klarna、Spotify','ストックホルムから世界的な会社が続けて生まれる。','inn'],
+ ['era','2010年代から　北の産業転換'],
+ ['2011','ウメオ大学、医学部の地域化','臨床教育を北部3都市に分散。北部に残る医師がほぼ倍になる。','edu'],
+ ['2012','Swish 開始','銀行が共同でつくった送金アプリ。数年で現金をほぼ置き換える。','inn'],
+ ['2014','ウメオが欧州文化首都に','文化への投資が町の誇りと若者の定着につながる経験になる。','inn'],
+ ['2017','Northvolt、シェレフテオを選ぶ','欧州最大級の電池工場。市は土地、電力、住宅、学校を用意した。','inn'],
+ ['2020','ウメオでの発見にノーベル化学賞','Charpentierのゲノム編集技術CRISPR-Cas9。','inn'],
+ ['2021','Sara kulturhus 開館','シェレフテオの木造高層の文化施設。対立を越えて建て、町の誇りになる。','inn'],
+ ['2022','転換学修支援が始まる','働く人が学び直す間、給与の最大80%を最長44週支給する。','wel'],
+ ['2024','NATO に加盟','200年続いた軍事的な非同盟を終える。','gov'],
+ ['2025','Northvolt が破産','3月。国は会社を救わず、失業した個人の再訓練を支える。ウメオ大学ではHolmberg学長が就任。','inn'],
+ ['era','2026年から2027年　岡山とつながる'],
+ ['2026.2','Lyten が工場を引き継ぐ','米国のLytenがNorthvoltのスウェーデン資産の買収を完了。限定的に再稼働。','inn'],
+ ['2026.5','岡山大学と Region Västerbotten が覚書','5月27日。地域開発部長と狩野副学長が署名。','oka'],
+ ['2026.9','総選挙','9月13日。政権づくりは11月末までかかった。','gov'],
+ ['2026.10','Holmberg 学長が岡山へ','10月5日、OLIVEプレキックオフで講演。「未来は待つものではなく、いま形づくるもの」。','oka'],
+ ['2026.11','前回の視察','ルンド、ストックホルム、シェレフテオ、ウメオで21件の面談。七つの原理を持ち帰る。','oka'],
+ ['2026.12','新内閣が発足','12月4日。クリステション首相の4党少数連立。','gov'],
+ ['2027.1','岡山大学とウメオ大学が MoU 調印','1月26日、ストックホルムのGrand Hôtelで（予定）。','oka']
+];
+(function(){
+  var cur='all',fb=$('#tl-filters'),ol=$('#tl');
+  [['all','すべて']].concat(Object.keys(CATS).map(function(k){return [k,CATS[k]]})).forEach(function(p){
+    var b=el('button',{type:'button','class':'pill','aria-pressed':p[0]==='all'?'true':'false'},p[1]);
+    b.addEventListener('click',function(){cur=p[0];$$('.pill',fb).forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');apply()});
+    fb.appendChild(b);
+  });
+  TL.forEach(function(r){
+    if(r[0]==='era'){ol.appendChild(el('li',{'class':'era'},'<span>'+r[1]+'</span>'));return}
+    ol.appendChild(el('li',{'class':'c-'+r[3]+(r[3]==='oka'?' oka':''),'data-cat':r[3]},'<div class="y">'+r[0]+'</div><div><h4>'+r[1]+'<span class="k">'+CATS[r[3]]+'</span></h4><p>'+r[2]+'</p></div>'));
+  });
+  function apply(){
+    var items=$$('li',ol);
+    items.forEach(function(li){if(!li.classList.contains('era'))li.hidden=!(cur==='all'||li.dataset.cat===cur)});
+    items.forEach(function(li,i){
+      if(!li.classList.contains('era'))return;
+      var any=false;for(var j=i+1;j<items.length&&!items[j].classList.contains('era');j++)if(!items[j].hidden)any=true;
+      li.hidden=!any;
+    });
+  }
+})();
+
+/* lanes */
+var LANES=[
+ {n:'基礎学校',sv:'grundskola',a:6,b:16,body:'6歳の就学前クラスから9年生まで。コミューンが運営し、授業料も給食も無料です。UFは小中学校向けに、企業や自治体の課題に取り組むプログラムも持ち、全国の小中学校の約49%で活動しています。',olive:'学校単体ではなく、親の働き方や暮らしと一体で見る。「学びの魅力は親の暮らしの魅力」という前回の結論の出発点です。'},
+ {n:'高校',sv:'gymnasium',a:16,b:19,body:'3年制で、大学準備系と職業系のプログラムがあります。入試はなく中学の成績で選抜。UFは2年か3年の1年間、科目「起業」（100ポイント。卒業に必要な2,500ポイントの一部）として行います。',olive:'N-E.X.T.拠点校やDXハイスクールで、UF岡山型を小さく試せるか。地域講師バンクが企業アドバイザーの役になります。'},
+ {n:'民衆大学',sv:'folkhögskola',a:18,b:70,body:'1868年に始まった成人の学校で、155校・約9.6万人。成績や学歴を問わず、対話を中心に学びます。高校を出ていない人の学び直しの入口にもなっています。',olive:'資格より先に「もう一度学んでみる」場があること。公民館や図書館の講座を、次の学びにつなぐ設計の参考になります。'},
+ {n:'Komvux',sv:'kommunal vuxenutbildning',a:20,b:70,body:'コミューンが運営する成人教育で、約35.7万人。介護職への最大の入口です。修了者の40%が保健・介護分野で、58%が2年後に介護職で働いています。移民向けスウェーデン語（SFI）と職業教育を組み合わせたコースもあります。',olive:'エッセンシャルワーカーを自治体が自分で育てる仕組み。岡山では誰がこの役を担うのか。1月25日の訪問（調整中）で運営の実際を聞きます。'},
+ {n:'職業大学',sv:'yrkeshögskola (YH)',a:19,b:70,body:'企業が課程の設計と運営に参加する、1〜3年の職業高等教育。運営グループは企業が過半で、職場実習が大きな割合を占めます。卒業1年後の就業率は81%。Northvoltのときは電池の課程がすぐに立ち上がりました。',olive:'企業が「必要な人材」を言うだけでなく、課程をつくる側に座る。ハレリカや会員企業との人材育成の協定に使える型です。'},
+ {n:'大学',sv:'universitet / högskola',a:19,b:70,body:'登録学生約47.6万人のうち36%が単科目のみ、30%が遠隔のみで学んでいます。学生支援は60歳まで。ウメオ大学は学生42,695人で、フルタイム換算の36%が遠隔です。',olive:'大学は18歳のためだけの場所ではない。単科目と遠隔を、県北や社会人に向けてどう開くか。'},
+ {n:'転換学修支援',sv:'omställningsstudiestöd',a:27,b:63,body:'2022年開始。働いている人が学び直す間、給与の最大80%を最長44週支給します。2025年は約2.1万人が受給。ただし予算73億クローナに対し支出は32億にとどまり、使い切れていません。対象年齢は報道にもとづく目安です。',olive:'日本の給付は「講座を指定する」型、スウェーデンは「本人の就労歴に対して出す」型。企業が人を送り出せない問題は両国共通です。'}
+];
+(function(){
+  var box=$('#lanes'),d=$('#lane-d');
+  function show(i){
+    var L=LANES[i];
+    $$('.lane',box).forEach(function(b,j){b.setAttribute('aria-pressed',j===i?'true':'false')});
+    d.innerHTML='<div><h3>'+L.n+'　<span class="note" style="font-family:var(--f-body)">'+L.a+'歳から</span></h3><p>'+L.body+'</p></div><div class="olive-note" style="margin:0"><span class="tag olive">OLIVEの視点</span><p style="margin-top:6px">'+L.olive+'</p></div>';
+  }
+  LANES.forEach(function(L,i){
+    var l=(L.a-6)/64*100,w=(L.b-L.a)/64*100;
+    var b=el('button',{type:'button','class':'lane','aria-pressed':'false'},'<span class="nm">'+L.n+'<small>'+L.sv+'</small></span><span class="trk"><i style="left:'+l+'%;width:'+w+'%"></i></span>');
+    b.addEventListener('click',function(){show(i)});
+    box.appendChild(b);
+  });
+  show(3);
+})();
+
+/* tabs */
+(function(){
+  var tabs=$$('#tabs [role=tab]');
+  function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;$('#'+x.getAttribute('aria-controls')).hidden=!on})}
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){sel(t)});
+    t.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!k)return;var n=tabs[(i+k+tabs.length)%tabs.length];sel(n);n.focus()});
+  });
+  sel(tabs[0]);
+})();
+
+/* quotes */
+var QUOTES=[
+ ['人が住みたい街でなければ、産業だけでは成功しない。','シェレフテオ市の企業誘致担当'],
+ ['未来は待つものではなく、いま・ここで形づくるもの。','Tora Holmberg　ウメオ大学 学長（2026年10月、岡山で）'],
+ ['起業家精神はスパイスではなく、土台だ。','Marcus Persson　Hedda Anderssongymnasiet 教員'],
+ ['成功していたから大学を望まなかった。大きな間違いだった。','シェレフテオの地元公職者'],
+ ['我々は大学ではない。教育をキュレートする。','Skellefteå University Alliance'],
+ ['動機は、能力から生まれる。','Dennis Hjelmström　ルンド市 義務教育責任者'],
+ ['隠さない代わりに、議論に居続ける勇気が要る。','シェレフテオ市　Expo展示の企画者'],
+ ['大学では遅い。もっと早く。','Patrik Persson　LU Ventures'],
+ ['子どもからシンクロトロンまで、全部の鎖をつなぐ。','Anna Sjöström Douagi　Science Village Scandinavia CEO'],
+ ['最大の問題はAIではなく、メンタルヘルスだ。','Skellefteå University Alliance'],
+ ['魅力ある地域に、魔法はない。','Tora Holmberg　ウメオ大学 学長'],
+ ['あなた方は、我々が考えていることをすでに実行している。','Skellefteå University Alliance（OLIVEの説明を聞いて）']
+];
+(function(){
+  var i=0;
+  function show(){$('#q-text').textContent='「'+QUOTES[i][0]+'」';$('#q-cite').textContent=QUOTES[i][1];$('#q-n').textContent=(i+1)+' / '+QUOTES.length}
+  $('#q-next').addEventListener('click',function(){i=(i+1)%QUOTES.length;show()});
+  $('#q-prev').addEventListener('click',function(){i=(i-1+QUOTES.length)%QUOTES.length;show()});
+  show();
+})();
+
+/* people */
+var TOWN={stockholm:'ストックホルム',umea:'ウメオ',skelleftea:'シェレフテオ',lund:'ルンド'};
+var PEOPLE=[
+ ['Jenny Ferry','Region Västerbotten','今回の全体調整役。1月26日から29日の行程を提案してくれた人。','umea','both'],
+ ['Vilho Jonsson','Region Västerbotten 顧問','三者円卓会議を提案。KomvuxとSkolverketの訪問を打診中。','stockholm','both'],
+ ['Tora Holmberg','ウメオ大学 学長','社会学者。2025年4月就任。2026年10月に岡山で講演し、1月26日に調印。','umea','now'],
+ ['Sabina Klausmeyer','ウメオ大学','MoUの実務窓口。','umea','prev'],
+ ['Petra Käck','ウメオ大学 International Office','MoUの協議と留学生支援。','umea','prev'],
+ ['Anders Sellström','North Sweden Stockholm Office','1月25日の新年交流会の窓口。','stockholm','now'],
+ ['Thomas Hartman ほか','Horizon GRACE','1月25日のワークショップ登壇者。Camilla Widmark（スウェーデン農業科学大学）、Auvikki de Boon（ウメオ大学）ら。','stockholm','now'],
+ ['UF Västerbotten','高校生の起業家教育 地域事務所','1,265人・400社。1月28日の意見交換を調整中。','umea','now'],
+ ['Christian Appelt','ヨーテボリ。元IKEAのイノベーション担当','「起業家精神は教育できるが、道場のような没入環境が要る」。ストックホルムで再会の可能性。','stockholm','prev'],
+ ['Agneta Marell、Jessica Eriksson','ウメオ大学 ビジネススクール','前回11月10日に面談。','umea','prev'],
+ ['Ronnie Berntsson、Anders Eklund','ウメオ大学 医学部','分散型教育と地域化の議論。','umea','prev'],
+ ['Christopher Frisk','ウメオ大学 Innovation Office','年約150件のアイデアと教授特権の説明。','umea','prev'],
+ ['Johan Lundberg、Jonas Westin、Rikard Eriksson','CERUM（地域科学センター）','地域データの研究。「AI地域科学チーム」案の発想元。','umea','prev'],
+ ['Johan Linder','Creative Crowd CEO','Sara kulturhusの4段階を語った人。教材のゲーム化の共同制作に前向き。','skelleftea','prev'],
+ ['Christer Åhlund','ルレオ工科大学 教授','市の種資金で計算機科学の研究が始まった経緯を説明。「近さと信頼、そして実績」。','skelleftea','prev'],
+ ['Patrik Sundberg','Skellefteå Kraft','エネルギー実証拠点ACE。「理由は変わっても解は電化」。','skelleftea','prev'],
+ ['Helena 氏（姓の綴りは確認中）','シェレフテオ市','Expoの「転換」展示を企画。「隠さない代わりに議論に居続ける勇気」。','skelleftea','prev'],
+ ['David 氏、Peter 氏','Skellefteå University Alliance','AI時代の学びの枠組みELVA。能力別ルーブリックの共同開発で合意。','skelleftea','prev'],
+ ['Johan Grundström Eriksson','ルンド市 イノベーション担当','前回ルンド全行程の調整役。生徒と教員の岡山訪問を構想。','lund','prev'],
+ ['Malin 校長、Marcus Persson','Hedda Anderssongymnasiet','UF参加514人で全国最大の市立高校。','lund','prev'],
+ ['Patrik Persson','LU Ventures','ルンド大学の投資会社。年300件から会社をつくる流れ。','lund','prev'],
+ ['Anna Sjöström Douagi','Science Village Scandinavia CEO','「子どもからシンクロトロンまで」。','lund','prev'],
+ ['Dennis Hjelmström、Adam Sandgren','ルンド市 教育部門、成長部門','「動機は能力から生まれる」「10分で大企業を集められる」。','lund','prev'],
+ ['Jonas Birgersson','ViaEuropa 創業者','エネルギーをインターネットのようにつなぐEnergyNet。','lund','prev'],
+ ['小林多恵','ルンド大学 研究者','日本とスウェーデンの仲介役。前回ルンドに同行。','lund','prev'],
+ ['對崎 一等書記官','在スウェーデン日本国大使館','「ボトムアップで突っ走ればいい」。','stockholm','prev']
+];
+(function(){
+  var f='all',q='',fb=$('#p-filters'),list=$('#plist');
+  [['all','すべて'],['now','今回会う'],['prev','前回会った'],['stockholm','ストックホルム'],['umea','ウメオ'],['skelleftea','シェレフテオ'],['lund','ルンド']].forEach(function(p){
+    var b=el('button',{type:'button','class':'pill','aria-pressed':p[0]==='all'?'true':'false'},p[1]);
+    b.addEventListener('click',function(){f=p[0];$$('.pill',fb).forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');draw()});
+    fb.appendChild(b);
+  });
+  $('#p-search').addEventListener('input',function(e){q=e.target.value.trim().toLowerCase();draw()});
+  function draw(){
+    var h='',n=0;
+    PEOPLE.forEach(function(p){
+      var now=p[4]==='now'||p[4]==='both',prev=p[4]==='prev'||p[4]==='both';
+      if(f==='now'&&!now)return;if(f==='prev'&&!prev)return;if(TOWN[f]&&p[3]!==f)return;
+      if(q&&(p[0]+p[1]+p[2]+TOWN[p[3]]).toLowerCase().indexOf(q)<0)return;
+      n++;
+      h+='<div class="person"><h4>'+p[0]+(now?' <span class="tag tbd">今回</span>':'')+(prev?' <span class="tag move">前回</span>':'')+'</h4><div class="org">'+p[1]+'　'+TOWN[p[3]]+'</div><p>'+p[2]+'</p></div>';
+    });
+    list.innerHTML=n?h:'<p class="empty">当てはまる人がいません。</p>';
+  }
+  draw();
+})();
+
+/* questions */
+var QS=[
+ ['1/25','成人教育（Komvux、Skolverket）',['移民向けスウェーデン語と介護の職業教育を組み合わせるコースは、何年で何割が修了し、就職しているか。','働いた経験を単位として認める仕組み（validering）は、誰が判定し、どのくらい期間を短くできるか。','雇用主である自治体やレギオンは、教育の中身と定員にどう関わっているか。','高校を出ていない成人と、学歴のある成人の学び直しで、仕組みはどう分かれているか。']],
+ ['1/25','SISP、GRACE、NSSO',['地方のサイエンスパークは何で自走しているか。自治体、大学、企業の負担の割合。','北部の4レギオンが首都に共同事務所を置く理由と、国やEUへの働きかけ方。','気候変動は北部の農山村の暮らしと仕事をどう変えると見ているか。']],
+ ['1/26','調印式と三者円卓会議',['MoUの4分野のうち、最初の1年で動かす具体案件を何にするか。','学生と教職員の往来を、どの資金で支えるか。','大学とレギオンの戦略的パートナーシップは、会議体、専任者、予算をどう置いているか。','寄付や協力を断る基準を、大学はどう決めているか。']],
+ ['1/27–28','ウメオ（InnoGS、UF、大学）',['ゲームの手法で若者の参画は本当に増えたか。何を指標にしているか。','分散型の看護師養成は、2030年に国の予算が切れたあとどうするか。','UFが職業系の高校で伸びている理由と、教員と企業アドバイザーの確保の仕方。','岡山でUF型を小さく試すなら、最小の構成は何か。']],
+ ['1/29','シェレフテオ（Allvargalan）',['Northvoltのあと、町は何を守り、何を書き換えたか。','SUAのCampus Connectに、企業から何件の相談が来たか。','AI時代の学びの枠組みELVAの、能力別ルーブリック共同開発の次の一歩。','若者が戻らない理由とされた「本社機能の不在」に、どんな手を打っているか。']]
+];
+(function(){
+  var box=$('#qgroups'),total=0;
+  QS.forEach(function(g){
+    var h='<h3><span class="num">'+g[0]+'</span>'+g[1]+'</h3>';
+    g[2].forEach(function(t){total++;h+='<label class="q"><input type="checkbox"><span>'+t+'</span></label>'});
+    box.appendChild(el('div',{'class':'qgroup'},h));
+  });
+  function upd(){$('#q-count').textContent=$$('input:checked',box).length+' / '+total+' 問'}
+  box.addEventListener('change',upd);upd();
+})();
+
+/* glossary */
+var GLOSS=[
+ ['コミューン','kommun','基礎自治体。全国に290。学校、保育、介護、成人教育を担い、所得税の約21%が直接入る。'],
+ ['レギオン','region','広域自治体。全国に21。医療、公共交通、地域開発を担う。'],
+ ['フィーカ','fika','コーヒーと甘いものの休憩。雑談で関係をつくる、職場の大事な時間。'],
+ ['UF','Ung Företagsamhet','「若い起業家精神」。高校生が1年間会社を経営する教育。1980年開始。'],
+ ['民衆大学','folkhögskola','成績や学歴を問わない成人の学校。1868年から。'],
+ ['コムヴクス','Komvux','コミューンの成人教育。介護職への最大の入口。'],
+ ['SFI','Svenska för invandrare','移民のためのスウェーデン語教育。Komvuxの一部。'],
+ ['職業大学','yrkeshögskola (YH)','企業が設計に参加する職業高等教育。'],
+ ['学習センター','lärcentrum','大学のない町に置く学びの拠点。部屋と通信、そして試験会場を提供する。'],
+ ['教授特権','lärarundantaget','研究成果の権利が大学ではなく研究者個人に属するという決まり。'],
+ ['職場実習','VFU','看護や教員養成の実習。受け入れ枠の不足が定員拡大の壁になっている。'],
+ ['転換学修支援','omställningsstudiestöd','働く人の学び直しに給与の最大80%を支給する制度。2022年開始。'],
+ ['バリデーリング','validering','働いた経験や過去の学びを評価し、単位や資格に読み替える仕組み。'],
+ ['准看護師','undersköterska','介護と医療の現場を支える職。Komvuxで養成される代表的な職種。'],
+ ['ヴェステルボッテン','Västerbotten','ウメオとシェレフテオのある北部の県。面積は九州より広く、人口は約28万人。'],
+ ['Västerbottensdagarna','','県の自治体・企業・大学がストックホルムのGrand Hôtelに集まる冬の催し。'],
+ ['SISP','Swedish Incubators & Science Parks','インキュベーターとサイエンスパークの全国団体。'],
+ ['NSSO','North Sweden Stockholm Office','北部の自治体・大学・企業が共同で置く首都の事務所。'],
+ ['InnoGS','Innovation Through Gamification Solutions','ゲームの手法で若者の参画と地方の人材定着を進めるEU事業。'],
+ ['SUA','Skellefteå University Alliance','シェレフテオ市と地元企業の財団。複数の大学の教育を町に引き込む。'],
+ ['ELVA','','SUAがまとめた、AI時代に人が伸ばす九つの能力の枠組み。'],
+ ['Interreg','','EUの国境を越えた地域協力の資金。NPAは北の周縁地域向けの枠。']
+];
+(function(){
+  var dl=$('#gl');
+  function draw(q){
+    var h='';
+    GLOSS.forEach(function(g){if(q&&(g[0]+g[1]+g[2]).toLowerCase().indexOf(q)<0)return;h+='<div><dt>'+g[0]+(g[1]?'<i>'+g[1]+'</i>':'')+'</dt><dd>'+g[2]+'</dd></div>'});
+    dl.innerHTML=h||'<p class="empty">当てはまる用語がありません。</p>';
+  }
+  $('#g-search').addEventListener('input',function(e){draw(e.target.value.trim().toLowerCase())});
+  draw('');
+})();
+
+/* quiz */
+var QUIZ=[
+ ['スウェーデンの基礎自治体（コミューン）はいくつ？',['47','290','1,718'],1,'290です。広域のレギオンは21。日本は47都道府県と1,718市町村です。','basics'],
+ ['ふつうの勤労者が払う所得税（約32%）は、どこの財源になる？',['ほぼ全額が国','国と地方で半分ずつ','全額が地方（コミューンとレギオン）'],2,'全額が地方です。住民が増えて稼ぐほど自治体が豊かになる。三者が近い理由の一番上の層です。','why'],
+ ['高校生が会社を経営するUFは、いつ、どこで始まった？',['1980年、リンショーピン','1995年、ストックホルム','2010年、ルンド'],0,'1980年にリンショーピンで、最初は2社35人でした。','education'],
+ ['いまUFを経験する高校生は、同学年のおよそ何人に1人？',['20人に1人','10人に1人','3人に1人'],2,'約3人に1人。2025/26年度は43,738人です。','education'],
+ ['ウメオ大学が内陸8自治体で開く看護師養成。出願できるのは？',['全国の誰でも','その地域に住民登録のある人','ウメオ市民だけ'],1,'その地域の住民に限定しています。あえて場所に結びつけて、定着をねらう設計です。','education'],
+ ['シェレフテオ市がNorthvoltの誘致で用意したものは？',['工場の建設費','法人税の免除','土地、電力、住宅、学校など「工場以外のすべて」'],2,'自治体の仕事は「工場以外のすべて」。破産のときも、国は会社ではなく個人を守りました。','innovation'],
+ ['破産したNorthvoltの工場を2026年2月に引き継いだのは？',['米国のLyten','Volvo','Skellefteå Kraft'],0,'Lytenです。限定的に再稼働し、敷地にはデータセンターの計画もあります。','innovation'],
+ ['1月26日にGrand Hôtelで調印するのは？',['岡山県とヴェステルボッテン県の姉妹協定','岡山大学とウメオ大学のMoU','OLIVEとUFの業務提携'],1,'岡山大学とウメオ大学のMoUです。Region Västerbottenとは2026年5月に覚書を結んでいます。','trip'],
+ ['成人が学びに参加する割合で、スウェーデンは？',['13.7%でEU平均並み','38.2%でEU1位','60%を超える'],1,'38.2%でEU1位。EU平均は13.7%です。','basics'],
+ ['前回の視察の第一の結論は？',['大学を増やせば人は残る','暮らしの魅力を高めないと、働き手の不足は解消しない','大企業を誘致すれば解決する'],1,'「暮らしの魅力」です。今回もこの目で確かめます。','lessons']
+];
+(function(){
+  var box=$('#quizbox'),i=0,score=0;
+  function ask(){
+    var Q=QUIZ[i];
+    box.innerHTML='<div class="prog">QUESTION '+(i+1)+' / '+QUIZ.length+'</div><h3>'+Q[0]+'</h3><div class="opts">'+Q[1].map(function(o,k){return '<button type="button" class="opt" data-k="'+k+'">'+o+'</button>'}).join('')+'</div><p class="fb" id="fb"></p>';
+    $$('.opt',box).forEach(function(b){b.addEventListener('click',function(){
+      var k=+b.dataset.k,ok=k===Q[2];if(ok)score++;
+      $$('.opt',box).forEach(function(x){x.disabled=true;if(+x.dataset.k===Q[2])x.classList.add('ok')});
+      if(!ok)b.classList.add('ng');
+      $('#fb').innerHTML=(ok?'<b>正解。</b>':'<b>惜しい。</b>')+Q[3]+(ok?'':' <a href="#'+Q[4]+'">この章を読む</a>');
+      var n=el('button',{type:'button','class':'qnext'},i<QUIZ.length-1?'次の問いへ':'結果を見る');
+      n.addEventListener('click',function(){i++;if(i<QUIZ.length)ask();else done()});
+      box.appendChild(n);n.focus();
+    })});
+  }
+  function done(){
+    var m=score>=9?'準備は万全です。現地では問いを一つでも多く持ち帰りましょう。':score>=6?'あと少し。間違えた章をもう一度読めば十分です。':'行程の章から順に、もう一周読んでみてください。';
+    box.innerHTML='<div class="prog">RESULT</div><div class="score">'+score+'<small style="font-size:.35em;font-family:var(--f-body);color:var(--ink-2)"> / '+QUIZ.length+' 問正解</small></div><p>'+m+'</p>';
+    var r=el('button',{type:'button','class':'qnext'},'もう一度');
+    r.addEventListener('click',function(){i=0;score=0;ask()});box.appendChild(r);
+  }
+  ask();
+})();
+})();
+</script>
+</body>
+</html>

@@ -10,6 +10,24 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 [hidden]{display:none!important}
+.twin{background:var(--night);color:#E8EDF4;border-radius:8px;padding:clamp(22px,3.4vw,38px);margin:0 0 34px;position:relative;overflow:hidden;border:1px solid #2A3B57}
+.twin::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:#F0A24E}
+.twin .kick{display:inline-block;background:#F0A24E;color:#0E1B30;font-weight:700;font-size:12px;letter-spacing:.1em;padding:2px 12px;border-radius:3px}
+.twin h3{font-size:clamp(22px,3vw,30px);line-height:1.5;margin:14px 0 8px;color:#fff}
+.twin h3 small{display:block;font-family:var(--f-body);font-size:13px;font-weight:500;letter-spacing:.04em;color:#B4C0D0;margin-top:2px}
+.twin>p{margin:0 0 20px;color:#CBD5E1;max-width:60em}
+.twin-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#2A3B57;border:1px solid #2A3B57;border-radius:6px;overflow:hidden}
+.twin-g>div{background:#132138;padding:12px 16px;font-size:14.5px;line-height:1.75;color:#DCE4EE}
+.twin-g .hd{font-family:var(--f-display);font-weight:700;font-size:17px;color:#fff;background:#1A2B46}
+.twin-g .hd span{font-family:var(--f-body);font-size:12px;font-weight:500;color:#B4C0D0;margin-left:8px}
+.twin-g b{display:block;font-size:11.5px;letter-spacing:.08em;color:#F3B26B;font-weight:700}
+.twin .ask{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.twin .ask li{padding-left:1.4em;position:relative;color:#E8EDF4;font-size:15px}
+.twin .ask li::before{content:"?";position:absolute;left:0;color:#F0A24E;font-family:var(--f-num);font-weight:700;font-size:18px;line-height:1.5}
+.twin .ask-h{margin:22px 0 0;font-weight:700;color:#F3B26B;font-size:13px;letter-spacing:.08em}
+.twin .src{margin:18px 0 0;font-size:12.5px;color:#8B9AAE}
+.twin .src a{color:#B7CA79}
+@media (max-width:640px){.twin-g{grid-template-columns:1fr}.twin-g .hd.o{margin-top:0}}
 :root{
   --paper:#F6F8F7; --surface:#FFFFFF; --surface-2:#ECF1EF; --ink:#13233A; --ink-2:#46566B; --ink-3:#6F7D8E;
   --line:#D5DDE1; --olive:#5C7026; --olive-deep:#3E4A1C; --olive-soft:#E7EDD6; --amber:#C96F1B; --amber-text:#96500F; --amber-soft:#FAEAD6;
@@ -737,6 +755,33 @@ footer li{margin:2px 0}
 <!-- 07 innovation -->
 <section class="sec" id="innovation">
   <div class="sec-h"><div class="sec-no">07</div><h2>イノベーション　町ごとに違う勝ち筋</h2><p>首都、南の大学町、北の大学町、北の工業の町。四つの町は別々のやり方で、知恵を仕事に変えています。</p></div>
+  <div class="twin" id="vrisp">
+    <span class="kick">OLIVE と同じ型</span>
+    <h3>VRISP　県まるごとを一つのサイエンスパークにする<small>Västerbotten Regional Innovation &amp; Science Park ／ Region Västerbotten</small></h3>
+    <p>建物の名前ではありません。イノベーションの支援がウメオとシェレフテオに集まり、小さな過疎の自治体に届きにくい。その差を埋めるため、県内15の自治体すべてに現地の窓口を置き、ばらばらの支援をつないで一つの基盤にする仕組みです。今回の受け入れ側の中心で、OLIVEが岡山でやろうとしていることの、いちばん近い実例になります。</p>
+    <div class="twin-g">
+      <div class="hd">VRISP<span>ヴェステルボッテン</span></div>
+      <div class="hd o">OLIVE<span>岡山</span></div>
+      <div><b>単位</b>県全体。15の自治体すべてに窓口</div>
+      <div><b>単位</b>県全体。8つの高等教育機関と自治体、産業界</div>
+      <div><b>出発点の課題</b>支援が2つの町に集中し、小さな町に届かない</div>
+      <div><b>出発点の課題</b>機関ごとに取り組みが分かれ、地域全体の力になりにくい</div>
+      <div><b>まとめ役</b>Region Västerbotten（県の広域自治体）。国のイノベーション庁 Vinnova が後押し</div>
+      <div><b>まとめ役</b>岡山大学が事務局。参画機関と一緒に運営</div>
+      <div><b>動かし方</b>県の開発戦略とイノベーション戦略を軸に、関係者が四半期ごとに集まって方向をそろえる</div>
+      <div><b>動かし方</b>円卓会議、ユースボード、OTD などの場で方向をそろえる</div>
+      <div><b>若者との関係</b>UF が若い世代を育て、VRISP がその先の事業化を受け持つ、という分担</div>
+      <div><b>若者との関係</b>ユースボードと高校・大学の学びを、地域の仕事にどうつなぐかが課題</div>
+    </div>
+    <p class="ask-h">現地で確かめたいこと</p>
+    <ul class="ask">
+      <li>15自治体の窓口は誰が担い、人件費は誰が出しているか。</li>
+      <li>四半期ごとの会合で、実際に何が決まり、何が動いたか。</li>
+      <li>UF で育った若者が、VRISP の支援にどうつながっているか。</li>
+      <li>HIB（Health Innovation Bridge Västerbotten）など分野別の取り組みと、どう役割を分けているか。</li>
+    </ul>
+    <p class="src">出どころ：<a href="https://regionvasterbotten.se/naringsliv-och-samhallsbyggnad/digitalisering-och-innovationsledning/vrisp-vasterbotten-regional-innovation-och-science-park" target="_blank" rel="noopener">Region Västerbotten「VRISP」</a>、Jenny Ferry 氏の2026年12月29日付の案内。期間と予算は公開ページで確認できていません。OLIVE 側の欄は、こちらの整理です。</p>
+  </div>
   <div class="tabs" role="tablist" id="tabs">
     <button role="tab" aria-selected="true" aria-controls="t-stockholm" id="tb-stockholm" type="button">ストックホルム<small>STOCKHOLM</small></button>
     <button role="tab" aria-selected="false" aria-controls="t-umea" id="tb-umea" type="button">ウメオ<small>UMEÅ</small></button>
@@ -991,7 +1036,7 @@ var DAYS=[
   {who:['funa'],loc:'jp',place:'岡山',items:[{t:'日中',h:'岡山に帰着',s:'move'}]}],go:['education','people','questions']},
  {id:'29',b:'29',w:'金',c:'ウメオほか',key:1,tracks:[
   {who:['kano','kk','oishi'],loc:'umea',place:'ウメオ（午後はシェレフテオの可能性）',items:[
-   {t:'午前',h:'Region Västerbotten との会合',d:'ウメオで。地域開発とイノベーション、日瑞の協力。4月の岡山訪問に向けて、互いの期待と目的、優先事項、会うべき人と組織を詰める。',s:'plan'},
+   {t:'午前',h:'Region Västerbotten との会合',d:'ウメオで。受け入れの中心はVRISP（07 イノベーションの冒頭を参照）。地域開発とイノベーション、日瑞の協力。4月の岡山訪問に向けて、互いの期待と目的、優先事項、会うべき人と組織を詰める。',s:'plan'},
    {t:'昼ごろ',h:'シェレフテオへ移動',d:'未定。海沿いを北へ約130km。',s:'tbd'},
    {t:'夜',h:'Alvargalan に参加',d:'未定。シェレフテオの経済界の授賞式。参加する場合、先方の案はシェレフテオ泊。',s:'tbd'},
    {t:'要調整',h:'帰国便との接続',d:'これまでは29日夜にアーランダへ飛ぶ想定だった。先方の案は30日にシェレフテオかウメオの空港から出発。30日の羽田行きに間に合う便を確認する。',s:'tbd'}]}],go:['tips','innovation','lessons','questions']},
@@ -1242,7 +1287,8 @@ var QS=[
  ['1/25','SISP、GRACE、NSSO',['地方のサイエンスパークは何で自走しているか。自治体、大学、企業の負担の割合。','北部の4レギオンが首都に共同事務所を置く理由と、国やEUへの働きかけ方。','気候変動は北部の農山村の暮らしと仕事をどう変えると見ているか。']],
  ['1/26','調印式と三者円卓会議',['MoUの4分野のうち、最初の1年で動かす具体案件を何にするか。','学生と教職員の往来を、どの資金で支えるか。','大学とレギオンの戦略的パートナーシップは、会議体、専任者、予算をどう置いているか。','寄付や協力を断る基準を、大学はどう決めているか。']],
  ['1/27–28','ウメオ（UF、ウメオ市、大学）',['ゲームの手法で若者の参画は本当に増えたか。何を指標にしているか。','分散型の看護師養成は、2030年に国の予算が切れたあとどうするか。','UFが職業系の高校で伸びている理由と、教員と企業アドバイザーの確保の仕方。','岡山でUF型を小さく試すなら、最小の構成は何か。']],
- ['1/29','シェレフテオ（Alvargalan）',['Northvoltのあと、町は何を守り、何を書き換えたか。','SUAのCampus Connectに、企業から何件の相談が来たか。','AI時代の学びの枠組みELVAの、能力別ルーブリック共同開発の次の一歩。','若者が戻らない理由とされた「本社機能の不在」に、どんな手を打っているか。']]
+ ['1/29','シェレフテオ（Alvargalan）',['Northvoltのあと、町は何を守り、何を書き換えたか。','SUAのCampus Connectに、企業から何件の相談が来たか。','AI時代の学びの枠組みELVAの、能力別ルーブリック共同開発の次の一歩。','若者が戻らない理由とされた「本社機能の不在」に、どんな手を打っているか。']],
+ ['1/29','Region Västerbotten（VRISP）',['15自治体の窓口は誰が担い、人件費は誰が出しているか。','四半期ごとの会合で、実際に何が決まり、何が動いたか。','UFで育った若者が、VRISPの支援にどうつながっているか。','4月の岡山訪問で、誰と誰を引き合わせるか。']],
 ];
 (function(){
   var box=$('#qgroups'),total=0;
@@ -1275,6 +1321,9 @@ var GLOSS=[
  ['Västerbottensdagarna','','県の自治体・企業・大学がストックホルムのGrand Hôtelに集まる冬の催し。'],
  ['SISP','Swedish Incubators & Science Parks','インキュベーターとサイエンスパークの全国団体。'],
  ['NSSO','North Sweden Stockholm Office','北部の自治体・大学・企業が共同で置く首都の事務所。'],
+ ['VRISP','Västerbotten Regional Innovation & Science Park','県内15自治体すべてに窓口を置き、県全体を一つのサイエンスパークのように動かす仕組み。OLIVEと同じ型。'],
+ ['HIB','Health Innovation Bridge Västerbotten','ヴェステルボッテンの医療・健康分野のイノベーションの橋渡し役。今回の受け入れ側の一つ。'],
+ ['GRACE','Growing Climate Resilience in Remote rural Areas through Community Empowerment','過疎の農山村の気候変動適応を住民主体で進めるEU事業。2025年10月〜2029年9月。Region Västerbottenが参加。'],
  ['InnoGS','Innovation Through Gamification Solutions','ゲームの手法で若者の参画と地方の人材定着を進めるEU事業。'],
  ['SUA','Skellefteå University Alliance','シェレフテオ市と地元企業の財団。複数の大学の教育を町に引き込む。'],
  ['ELVA','','SUAがまとめた、AI時代に人が伸ばす九つの能力の枠組み。'],

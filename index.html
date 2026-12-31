@@ -10,6 +10,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 [hidden]{display:none!important}
+.prog{position:fixed;left:0;top:0;height:3px;width:0;background:var(--amber);z-index:50;pointer-events:none}
+.totop{position:fixed;right:18px;bottom:18px;z-index:40;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:18px;cursor:pointer;box-shadow:0 4px 14px rgba(14,27,48,.14);opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s;pointer-events:none}
+.totop.on{opacity:1;transform:none;pointer-events:auto}
+.totop:hover{background:var(--surface-2)}
+@media (prefers-reduced-motion:reduce){.totop{transition:none}}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:0 0 18px}
+.pillar{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--olive);border-radius:6px;padding:18px 20px 16px}
+.pillar.a{border-top-color:var(--amber)}
+.pillar .v{font-family:var(--f-display);font-weight:700;font-size:26px;line-height:1.3;display:flex;align-items:baseline;gap:10px}
+.pillar .v small{font-family:var(--f-num);font-weight:600;font-size:15px;color:var(--ink-3);letter-spacing:.04em}
+.pillar p{margin:6px 0 0;font-size:14.5px;color:var(--ink-2);line-height:1.75}
+.pillar p b{color:var(--ink)}
+.todo{background:var(--olive-soft);border-radius:6px;padding:16px 20px 12px;margin:0 0 34px}
+.todo h4{margin:0 0 6px;font-size:14px;letter-spacing:.06em;color:var(--olive-deep);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.todo h4 span{font-weight:500;color:var(--ink-2);letter-spacing:0}
+.todo .cols{gap:0 30px}
+.todo .qgroup{border-top:0;padding:0}
+.todo .qgroup .q:first-child{border-top:0}
+.todo .q{border-color:color-mix(in srgb,var(--olive) 22%,transparent)}
+.pb-note{font-size:14px;color:var(--ink-2);margin:0 0 14px;max-width:62em}
+.pb{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.pb div{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:11px 15px 10px;display:flex;flex-direction:column}
+.pb b{font-family:var(--f-display);font-size:19px;line-height:1.45}
+.pb i{font-style:normal;font-size:12.5px;color:var(--olive);font-weight:700;letter-spacing:.03em;margin-top:1px}
+.pb span{font-size:13.5px;color:var(--ink-2);line-height:1.65;margin-top:3px}
+.pb div.star{border-color:var(--amber);box-shadow:inset 3px 0 0 var(--amber)}
+.sound{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0 26px;margin:18px 0 0;padding:0;list-style:none;font-size:13.5px;color:var(--ink-2)}
+.sound li{border-top:1px solid var(--line);padding:8px 0}
+.sound b{color:var(--ink);font-family:var(--f-display);font-size:16px;margin-right:8px}
 .twin{background:var(--night);color:#E8EDF4;border-radius:8px;padding:clamp(22px,3.4vw,38px);margin:0 0 34px;position:relative;overflow:hidden;border:1px solid #2A3B57}
 .twin::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:#F0A24E}
 .twin .kick{display:inline-block;background:#F0A24E;color:#0E1B30;font-weight:700;font-size:12px;letter-spacing:.1em;padding:2px 12px;border-radius:3px}
@@ -400,6 +429,8 @@ footer li{margin:2px 0}
   </div>
 </nav>
 
+<div class="prog" id="prog" aria-hidden="true"></div>
+<button class="totop" id="totop" type="button" aria-label="ページの先頭へ戻る">↑</button>
 <header class="hero" id="top">
   <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap hero-in">
@@ -442,6 +473,28 @@ footer li{margin:2px 0}
 <!-- 01 trip -->
 <section class="sec" id="trip">
   <div class="sec-h"><div class="sec-no">01</div><h2>11日間の行程</h2><p>日付を選ぶと、その日の動きと場所、日の出と日の入りが変わります。調整中の予定はそのまま「調整中」と表示しています。</p></div>
+  <div class="pillars">
+    <div class="pillar a"><div class="v">結ぶ<small>1/26</small></div><p><b>岡山大学とウメオ大学のMoU調印</b>と円卓会議。5月の Region Västerbotten との覚書に続き、大学どうしの線を引きます。</p></div>
+    <div class="pillar"><div class="v">学ぶ<small>1/27–28</small></div><p><b>UF、ウメオ市、ウメオ大学、VRISP</b>。若者を育て、地域に残し、事業につなぐ仕組みを、担い手から直接聞きます。</p></div>
+    <div class="pillar"><div class="v">つなぐ<small>1/29</small></div><p><b>4月の岡山訪問の準備</b>。誰と誰を引き合わせ、何を一緒に始めるかを、Region Västerbotten と詰めます。</p></div>
+  </div>
+  <div class="todo">
+    <h4>出発までの宿題<span>チェックはこの画面を開いている間だけ残ります</span></h4>
+    <div class="cols">
+      <div class="qgroup">
+        <label class="q"><input type="checkbox"><span>UF 会合での OLIVE 紹介（英語）。27日13:00、先方から依頼あり</span></label>
+        <label class="q"><input type="checkbox"><span>調印式でのコメント（英語）。26日16:00</span></label>
+        <label class="q"><input type="checkbox"><span>円卓会議で岡山側から出す優先課題を3つに絞る</span></label>
+        <label class="q"><input type="checkbox"><span>GRACE セミナーの登録（25日、任意）</span></label>
+      </div>
+      <div class="qgroup">
+        <label class="q"><input type="checkbox"><span>26日の公式夕食会用のスーツ</span></label>
+        <label class="q"><input type="checkbox"><span>29日夜から30日の帰国便への接続を確認</span></label>
+        <label class="q"><input type="checkbox"><span>4月に岡山で会ってもらいたい人と場所のリスト</span></label>
+        <label class="q"><input type="checkbox"><span>英語の名刺と、小さな岡山のお土産</span></label>
+      </div>
+    </div>
+  </div>
   <div class="who" id="who" role="group" aria-label="メンバーで絞り込む"><span>メンバー</span></div>
   <div class="days" id="days" role="group" aria-label="日付を選ぶ"></div>
   <div class="trip">
@@ -493,6 +546,17 @@ footer li{margin:2px 0}
       <p class="note" style="margin-top:10px">くわしい数字と広がり方は <a href="#education">06 教育</a> にあります。</p>
     </div>
     <div class="card">
+      <h3>ウメオ市の若者参画 <span class="tag plan">1/28 9:00 ウメオ</span></h3>
+      <p>ウメオは人口約13.5万人、学生が4万人を超える大学の町です。市は若者を「支援の対象」ではなく「決める側」に置こうとしており、28日の午前はその担当者から話を聞きます。</p>
+      <dl class="kv">
+        <dt>当日の話題</dt><dd>地域の意思決定への若者の参画と影響力、子どもと若者の権利、民主主義と市民参加、欧州ユース首都をめざす取り組み</dd>
+        <dt>欧州ユース首都</dt><dd>European Youth Forum が2009年から毎年1都市を選ぶ称号。2026年はトロムソ、2027年はパルマ、2028年はポドゴリツァ</dd>
+        <dt>ウメオの挑戦</dt><dd>2029年の選考で最終候補5都市（ウメオ、キェルツェ、ペルニク、トルナヴァ、独蘭国境のEuregio）に残ったが、選ばれなかった。市は取り組みを続ける方針</dd>
+        <dt>町の下地</dt><dd>1965年の大学設置で人口が4.7万から13.5万に。2014年には欧州文化首都</dd>
+        <dt>OLIVEとの接点</dt><dd>ユースボードを「意見を聞く場」で終わらせず、決定にどう関わらせるか。落選後も続ける理由と、若者の声が実際に政策を変えた例を聞きたい</dd>
+      </dl>
+    </div>
+    <div class="card">
       <h3>InnoGS <span class="tag tbd">最新の案内に記載なし</span></h3>
       <p>InnoGS（Innovation Through Gamification Solutions）は、ゲームの手法とデジタルの道具で、若者の参画、人材不足の解消、地方への人材定着を進めるEUの事業です。当初は1月27〜28日にウメオでの会議（テーマ「若者の創造的な未来」）に出る想定でしたが、12月29日に届いた行程には入っていません。Region Västerbotten が進める若者政策の背景として押さえておきます。</p>
       <dl class="kv">
@@ -529,6 +593,7 @@ footer li{margin:2px 0}
     <button type="button" class="pill" aria-pressed="false" data-tip="sl">ストックホルムの電車とバス</button>
     <button type="button" class="pill" aria-pressed="false" data-tip="north">ウメオとシェレフテオの移動</button>
     <button type="button" class="pill" aria-pressed="false" data-tip="winter">冬の装備と習慣</button>
+    <button type="button" class="pill" aria-pressed="false" data-tip="manner">会議と会食の作法</button>
     <button type="button" class="pill" aria-pressed="false" data-tip="help">入国と困ったとき</button>
   </div>
 
@@ -603,6 +668,19 @@ footer li{margin:2px 0}
     </div>
   </div>
 
+  <div class="tp" id="tip-manner" hidden>
+    <p class="town-lead">肩書より名前、形式より中身。ただし時間と乾杯だけは、きちんと守ります。</p>
+    <div class="items">
+      <div class="item"><h4>時間ぴったりに始まる</h4><p>会議も会食も定刻に始まります。5分前に着いておくのが無難です。遅れるときは必ず一報を入れます。</p></div>
+      <div class="item"><h4>ファーストネームで呼ぶ</h4><p>学長でも知事でも、名前で呼び合います。「Professor」「Mr.」は最初の挨拶まで。こちらも名前で名乗ると距離が縮まります。</p></div>
+      <div class="item"><h4>会議は合意でつくる</h4><p>役職が上の人が決めるのではなく、全員が意見を出して落としどころを探します。沈黙は考えている合図です。その場で即答を迫らず、持ち帰りを認め合います。</p></div>
+      <div class="item"><h4>フィーカは仕事の一部</h4><p>コーヒーと甘いパンの休憩「fika」は、雑談の時間であり情報交換の場です。誘われたら断らず、本音はここで出ます。</p></div>
+      <div class="item"><h4>乾杯は目を合わせる</h4><p>ホストが「Skål」と言うまで飲みません。グラスを上げ、相手の目を見て、ひと口飲み、もう一度目を合わせてから置きます。グラスは当てなくてかまいません。</p></div>
+      <div class="item"><h4>食事のお礼を言う</h4><p>食べ終えたら「Tack för maten」。正式な晩餐では、主賓がお礼の短いスピーチをする習慣があります。26日の公式夕食会では、ひとこと求められる心づもりを。</p></div>
+      <div class="item"><h4>服装</h4><p>ふだんの会議はジャケット程度で十分です。26日の公式夕食会だけは「ビジネスフォーマル（スーツ）」と指定されています。屋内は暖かいので、重ね着で調整します。</p></div>
+      <div class="item"><h4>お土産は小さく</h4><p>高価な贈り物は相手を困らせます。岡山らしい小さなもので十分です。公的機関の人は受け取れる額に決まりがあることもあります。</p></div>
+    </div>
+  </div>
   <div class="tp" id="tip-help" hidden>
     <p class="town-lead">番号は二つだけ覚えます。緊急は112、日本国大使館はストックホルムにあります。</p>
     <div class="items">
@@ -638,6 +716,7 @@ footer li{margin:2px 0}
       <label class="q"><input type="checkbox"><span>変換プラグ（C型）とモバイルバッテリー</span></label>
       <label class="q"><input type="checkbox"><span>帽子、手袋、滑りにくい靴</span></label>
       <label class="q"><input type="checkbox"><span>英語の名刺</span></label>
+      <label class="q"><input type="checkbox"><span>スーツ（26日の公式夕食会）</span></label>
       <label class="q"><input type="checkbox"><span>常備薬</span></label>
       <label class="q"><input type="checkbox"><span>日程表と緊急連絡先の紙の控え</span></label>
     </div>
@@ -905,20 +984,21 @@ footer li{margin:2px 0}
 
 <!-- 11 words -->
 <section class="sec" id="words">
-  <div class="sec-h"><div class="sec-no">11</div><h2>ことば</h2><p>資料や会話に出てくるスウェーデン語と、最初のひとことです。</p></div>
+  <div class="sec-h"><div class="sec-no">11</div><h2>ことば</h2><p>資料や会話に出てくる用語と、現地でそのまま使えるスウェーデン語です。</p></div>
   <div class="tools"><input class="search" id="g-search" type="search" placeholder="用語を探す（例：Komvux、レギオン）" aria-label="用語を検索"></div>
   <dl class="gl" id="gl"></dl>
-  <div class="sub-h"><h3>最初のひとこと</h3></div>
-  <div class="phr">
-    <div><b>Hej!</b><span>ヘイ。こんにちは。誰にでも使える</span></div>
-    <div><b>Tack så mycket</b><span>タック ソ ミュッケ。ありがとうございます</span></div>
-    <div><b>God morgon</b><span>グ モロン。おはようございます</span></div>
-    <div><b>Trevligt att träffas</b><span>トレーヴリット アット トレッファス。お会いできてうれしいです</span></div>
-    <div><b>Ursäkta</b><span>ウーシェクタ。すみません</span></div>
-    <div><b>Skål!</b><span>スコール。乾杯</span></div>
-    <div><b>Hej då</b><span>ヘイ ド。さようなら</span></div>
-    <div><b>Vi kommer från Okayama</b><span>ヴィ コンメル フロン オカヤマ。岡山から来ました</span></div>
-  </div>
+  <div class="sub-h" id="phrases"><h3>よく使うスウェーデン語</h3></div>
+  <p class="pb-note">仕事の場はほぼ英語で通じます。それでも、最初と最後のひとことをスウェーデン語にすると、場がやわらぎます。橙の線がついたものだけ覚えれば十分です。カタカナは近い音の目安です。</p>
+  <div class="filters" id="pb-tabs" role="group" aria-label="場面で絞り込む"></div>
+  <div class="pb" id="pb"></div>
+  <ul class="sound">
+    <li><b>å</b>「オー」。Umeå はウーメオ、Skellefteå はシェレフテオ</li>
+    <li><b>ä</b>「エ」に近い。Västerbotten はヴェステルボッテン</li>
+    <li><b>ö</b>「ウ」と「エ」の間。öl（ビール）はウール</li>
+    <li><b>j</b>ヤ行の音。ja はヤー、Jenny はイェンニ</li>
+    <li><b>k + e, i, y, ä, ö</b>「シェ」「シ」に近い。Kista はシスタ</li>
+    <li><b>sk + e, i, y, ä, ö</b>息の混じった「シェ」「フェ」。Skellefteå、sju（7）</li>
+  </ul>
 </section>
 
 <!-- 12 quiz -->
@@ -944,6 +1024,7 @@ footer li{margin:2px 0}
       <li><a href="https://www.swedenabroad.se/sv/utlandsmyndigheter/finland-helsingfors/aktuellt/nyheter/sveriges-nya-regering/" target="_blank" rel="noopener">Sweden Abroad「Sveriges nya regering」（2026年12月7日）</a></li>
       <li><a href="https://hurbra.se/sveriges-nya-regering-2026/" target="_blank" rel="noopener">hurbra.se「Sveriges nya regering 2026」（首相承認の日付と連立の構成）</a></li>
       <li><a href="https://www.interreg-npa.eu/projects/innogs/home/about-the-project/" target="_blank" rel="noopener">Interreg NPA「InnoGS – About the project」</a></li>
+      <li>欧州ユース首都：<a href="https://www.youthforum.org/news/european-youth-capital-2029-we-know-the-5-finalist-cities" target="_blank" rel="noopener">European Youth Forum（2029年の最終候補）</a>、<a href="https://en.wikipedia.org/wiki/European_Youth_Capital" target="_blank" rel="noopener">Wikipedia（歴代の都市）</a></li>
       <li>GRACE：<a href="https://cordis.europa.eu/project/id/101214172" target="_blank" rel="noopener">CORDIS（EUの事業データベース）</a>、<a href="https://www.cmcc.it/projects/grace-growing-climate-resilience-in-remote-rural-areas-through-community-empowerment" target="_blank" rel="noopener">CMCC</a></li>
       <li>InnoGS：<a href="https://keep.eu/projects/30836" target="_blank" rel="noopener">keep.eu（参加機関）</a>、<a href="https://www.interreg-npa.eu/media/hoyhdes0/innogs-halfway-newsletter.pdf" target="_blank" rel="noopener">中間ニュースレター</a>、<a href="https://regionvasterbotten.se/naringsliv-och-samhallsbyggnad/digitalisering-och-innovationsledning/innovationsledning/innogs-innovation-through-gamification-solutions" target="_blank" rel="noopener">Region Västerbotten</a></li>
       <li>Alvargalan：<a href="https://alvar.nu/" target="_blank" rel="noopener">alvar.nu（公式）</a>、<a href="https://www.norran.se/nyheter/skelleftea/artikel/har-ar-alla-nomineringar-till-alvargalan-2027/r9mynxol" target="_blank" rel="noopener">Norran（2027年の候補）</a>、<a href="https://megafonen.se/2025/11/de-kan-vinna-priser-nar-alvargalan-atervander-i-februari-se-lista-har" target="_blank" rel="noopener">Megafonen（2026年の賞の構成）</a></li>
@@ -1402,6 +1483,98 @@ var QUIZ=[
     r.addEventListener('click',function(){i=0;score=0;ask()});box.appendChild(r);
   }
   ask();
+})();
+
+/* phrase book */
+var PB_CATS={hi:'あいさつ',re:'お礼と返事',mt:'会議と自己紹介',fd:'食事とフィーカ',sg:'町の看板',nm:'数と日にち'};
+var PB=[
+ ['Hej!','ヘイ','こんにちは。朝でも夜でも、誰にでも使える','hi',1],
+ ['God morgon','グ モロン','おはようございます','hi'],
+ ['God kväll','グ クヴェル','こんばんは','hi'],
+ ['Välkommen','ヴェールコンメン','ようこそ。迎えられたときによく聞く','hi'],
+ ['Trevligt att träffas','トレーヴリット アット トレッファス','お会いできてうれしいです','hi',1],
+ ['Hur mår du?','フール モール ドゥ','お元気ですか','hi'],
+ ['Bra, tack','ブラー タック','元気です、ありがとう','hi'],
+ ['Hej då','ヘイ ドー','さようなら','hi',1],
+ ['Vi ses!','ヴィ セース','またね。また会いましょう','hi'],
+ ['Tack','タック','ありがとう。店でも会議でも一日に何十回も使う','re',1],
+ ['Tack så mycket','タック ソ ミュッケ','どうもありがとうございます','re',1],
+ ['Varsågod','ヴァーショグー','どうぞ。どういたしまして','re'],
+ ['Ja ／ Nej','ヤー ／ ネイ','はい ／ いいえ','re'],
+ ['Ursäkta','ウーシェクタ','すみません。声をかけるとき、道をあけてもらうとき','re'],
+ ['Förlåt','フォーロート','ごめんなさい','re'],
+ ['Ingen fara','インゲン ファーラ','大丈夫です。気にしないで','re'],
+ ['Jag förstår inte','ヤー フォシュトール インテ','わかりません','re'],
+ ['Talar du engelska?','ターラル ドゥ エンゲルスカ','英語を話しますか','re'],
+ ['Jag heter …','ヤー ヘーテル','私の名前は…です','mt',1],
+ ['Vi kommer från Okayama i Japan','ヴィ コンメル フロン オカヤマ イ ヤーパン','日本の岡山から来ました','mt',1],
+ ['Tack för att vi fick komma','タック フォール アット ヴィ フィック コンマ','お招きいただきありがとうございます','mt'],
+ ['Tack för senast','タック フォール セーナスト','先日はありがとうございました。前回会った人への定番のひとこと','mt',1],
+ ['Tack för idag','タック フォール イダー','今日はありがとうございました。会議の締めに','mt',1],
+ ['Det var mycket intressant','デ ヴァール ミュッケ イントレサント','とても興味深かったです','mt'],
+ ['Grattis!','グラッティス','おめでとうございます','mt'],
+ ['Lycka till!','リュッカ ティル','うまくいきますように','mt'],
+ ['Vi ses i Okayama i april','ヴィ セース イ オカヤマ イ アプリル','4月に岡山でお会いしましょう','mt',1],
+ ['Skål!','スコール','乾杯。相手の目を見て','fd',1],
+ ['Tack för maten','タック フォール マーテン','ごちそうさまでした','fd',1],
+ ['Smaklig måltid','スマークリ モールティード','どうぞ召し上がれ','fd'],
+ ['Det var jättegott','デ ヴァール イェッテゴット','とてもおいしかったです','fd'],
+ ['Fika','フィーカ','コーヒーと甘いパンの休憩。動詞にもなる','fd'],
+ ['En kaffe, tack','エン カッフェ タック','コーヒーを一つください','fd'],
+ ['Vatten','ヴァッテン','水。水道水は無料でおいしい','fd'],
+ ['Notan, tack','ノータン タック','お会計をお願いします','fd'],
+ ['Jag är allergisk mot …','ヤー エール アレルギスク モート','…にアレルギーがあります','fd'],
+ ['Ingång ／ Utgång','インゴング ／ ユートゴング','入口 ／ 出口','sg'],
+ ['Öppet ／ Stängt','オッペット ／ ステングト','営業中 ／ 閉店','sg'],
+ ['Tryck ／ Drag','トリュック ／ ドラーグ','押す ／ 引く（ドア）','sg'],
+ ['Toalett','トアレット','トイレ','sg'],
+ ['Spår','スポール','番線、ホーム','sg'],
+ ['Biljett','ビリェット','切符','sg'],
+ ['Hållplats','ホルプラッツ','バス停','sg'],
+ ['Försenad ／ Inställd','フォシェーナッド ／ インステルド','遅延 ／ 運休','sg'],
+ ['Kontantfritt','コンタントフリット','現金は使えません','sg'],
+ ['Apotek','アポテーク','薬局','sg'],
+ ['Nödutgång','ヌードユートゴング','非常口','sg'],
+ ['ett, två, tre','エット、トヴォー、トレー','1、2、3','nm'],
+ ['fyra, fem, sex','フィーラ、フェム、セックス','4、5、6','nm'],
+ ['sju, åtta, nio, tio','フー、オッタ、ニーオ、ティーオ','7、8、9、10','nm'],
+ ['idag ／ imorgon','イダー ／ イモロン','今日 ／ 明日','nm'],
+ ['måndag – fredag','モンダ – フレーダ','月曜から金曜。火は tisdag、水は onsdag、木は torsdag','nm'],
+ ['kronor','クローノル','クローナ（通貨）の複数形。値札は kr','nm'],
+ ['Klockan tio','クロッカン ティーオ','10時。円卓会議は klockan tio','nm']
+];
+(function(){
+  var cur='star',tabs=$('#pb-tabs'),box=$('#pb');
+  if(!tabs||!box)return;
+  [['star','まずこれだけ'],['all','すべて']].concat(Object.keys(PB_CATS).map(function(k){return [k,PB_CATS[k]]})).forEach(function(p){
+    var b=el('button',{type:'button','class':'pill','aria-pressed':p[0]===cur?'true':'false'},p[1]);
+    b.addEventListener('click',function(){cur=p[0];$$('.pill',tabs).forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');draw()});
+    tabs.appendChild(b);
+  });
+  function draw(){
+    box.innerHTML='';
+    PB.forEach(function(r){
+      if(cur==='star'?!r[4]:(cur!=='all'&&r[3]!==cur))return;
+      box.appendChild(el('div',{'class':r[4]?'star':'',lang:'ja'},'<b lang="sv">'+r[0]+'</b><i>'+r[1]+'</i><span>'+r[2]+'</span>'));
+    });
+  }
+  draw();
+})();
+
+/* reading progress and back to top */
+(function(){
+  var bar=$('#prog'),btn=$('#totop');
+  if(!bar||!btn)return;
+  var tick=false;
+  function upd(){
+    tick=false;
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.width=(h>0?Math.min(100,window.scrollY/h*100):0)+'%';
+    btn.classList.toggle('on',window.scrollY>900);
+  }
+  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
+  btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+  upd();
 })();
 })();
 </script>
